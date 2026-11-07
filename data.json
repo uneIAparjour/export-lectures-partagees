@@ -5208,5 +5208,235 @@
     "letter": 52,
     "cat": "etudes",
     "source": "LinkedIn (Alexandra Barberet)"
+  },
+  {
+    "id": 522,
+    "title": "Data centers en France : l'enfumage de la « souveraineté numérique »",
+    "desc": "Plus de 90 % de la puissance électrique réservée aux data centers revient à des acteurs extra-européens (commission d'enquête, Assemblée nationale).",
+    "url": "https://bonpote.com/data-centers-en-france-lenfumage-de-la-souverainete-numerique/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "geopolitique",
+    "source": "Bon Pote"
+  },
+  {
+    "id": 523,
+    "title": "IA générative : quel impact environnemental réel et comment l'encadrer ?",
+    "desc": "Avis de l'ADEME : la consommation électrique des data centers pourrait être multipliée par 3,7 en France d'ici 2035.",
+    "url": "https://infos.ademe.fr/societe-politiques-publiques/2026/ia-generative-quel-impact-environnemental-reel-et-comment-lencadrer/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "geopolitique",
+    "source": "ADEME"
+  },
+  {
+    "id": 524,
+    "title": "Baromètre 2026 : les jeunes, le harcèlement et l'IA",
+    "desc": "Baromètre e-Enfance / 3018 : un jeune sur 4 se tourne vers l'IA en cas de harcèlement ; plus de 8 victimes sur 10 qui l'ont utilisée la jugent utile.",
+    "url": "https://www.linkedin.com/posts/lassociation-e-enfance-3018-dans-les-m%C3%A9dias-ugcPost-7522962430205911040-hY87/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "LinkedIn (e-Enfance / 3018)"
+  },
+  {
+    "id": 525,
+    "title": "L'IA fera-t-elle la prochaine élection ?",
+    "desc": "16 % des Français ont utilisé l'IA pour choisir aux dernières municipales (Terra Nova) ; alerte sur des chatbots conçus pour créer de l'attachement.",
+    "url": "https://www.linkedin.com/posts/nadia-guerouaou-phd-004b28224_lia-fera-t-elle-la-prochaine-%C3%A9lection-ugcPost-7522952385586102274-D4r5/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "LinkedIn (Nadia Guerouaou)"
+  },
+  {
+    "id": 526,
+    "title": "Peut-on refuser d'utiliser l'intelligence artificielle ?",
+    "desc": "Aux États-Unis, deux salariés ont obtenu une dispense pour ne pas utiliser l'IA au travail, et des mathématiciens s'engagent à s'en passer.",
+    "url": "https://mondenumerique.info/podcast/monde-numerique/episode/peut-on-refuser-dutiliser-lintelligence-artificielle-zoom-tech",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "Monde Numérique"
+  },
+  {
+    "id": 527,
+    "title": "Maladie de Charcot : quand l'intelligence artificielle permet aux patients de retrouver leur voix",
+    "desc": "Grâce à Kyutai, Olivier Goy, atteint de la maladie de Charcot, dialogue avec sa propre voix reproduite à partir d'un enregistrement de 2019.",
+    "url": "https://www.la-croix.com/societe/maladie-de-charcot-quand-l-intelligence-artificielle-permet-aux-patients-de-retrouver-leur-voix-20261102",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "La Croix"
+  },
+  {
+    "id": 528,
+    "title": "Outlier, Scale AI : l'envers du travail d'annotation",
+    "desc": "Étude de Thomas Le Bonniec (35 travailleurs, 12 pays de l'UE) sur Outlier : annotateurs diplômés et précaires, pièce d'identité et selfies exigés.",
+    "url": "https://www.youtube.com/watch?v=xqbTKvlLaU0",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "travail",
+    "source": "YouTube (Journal l'Humanité)"
+  },
+  {
+    "id": 529,
+    "title": "Assises de l'IA et des territoires : le « livre ouvert » du Loiret",
+    "desc": "Le Département du Loiret présente sa démarche en « livre ouvert » sonore : gouvernance, formation, charte, usages accompagnés, outils 100 % locaux.",
+    "url": "https://www.linkedin.com/posts/sandrine-g%C3%A9rard-562b8415b_aux-assises-de-lia-et-des-territoires-ce-ugcPost-7523818413345906688-owg6/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "travail",
+    "source": "LinkedIn (Sandrine Gérard)"
+  },
+  {
+    "id": 530,
+    "title": "Ni 0, ni 1 : ce que l'affaire Orélien expose",
+    "desc": "Après le retrait du roman d'Orélien du Goncourt, Mathieu Hétu propose six niveaux d'usage de l'IA, entre « humain » et « machine ».",
+    "url": "https://www.linkedin.com/pulse/ni-0-1-ce-que-laffaire-or%C3%A9lien-expose-sur-la-relation-mathieu-h%C3%A9tu-n2exc/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "LinkedIn (Mathieu Hétu)"
+  },
+  {
+    "id": 531,
+    "title": "L'absence d'IA ne se prouve pas",
+    "desc": "L'affaire Orélien montre ce qui attend les établissements : juger l'usage de l'IA dans un travail écrit sans règles fixées à l'avance.",
+    "url": "https://christianecaneva.substack.com/p/labsence-dia-ne-se-prouve-pas",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "Substack (Christiane Caneva)"
+  },
+  {
+    "id": 532,
+    "title": "Homère serait-il aujourd'hui accusé d'avoir écrit l'Iliade avec une IA ?",
+    "desc": "Samuel Lequette défend le droit d'une œuvre à être jugée sans que son auteur rende compte de sa fabrication.",
+    "url": "https://actualitte.com/article/134865/humeurs/homere-serait-il-aujourd-hui-accuse-d-avoir-ecrit-l-iliade-avec-une-ia",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "ActuaLitté"
+  },
+  {
+    "id": 533,
+    "title": "Affiches publicitaires générées par IA à Paris",
+    "desc": "Des affiches publicitaires générées par IA, jugées « vides d'âme » par un graphiste, alors que la responsable de campagne assume cet effet.",
+    "url": "https://www.instagram.com/reel/DfNiuzaDwDC/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "Instagram (Brut)"
+  },
+  {
+    "id": 534,
+    "title": "Chine : des mini-séries entièrement générées par IA",
+    "desc": "Des mini-séries entièrement générées par IA, deux fois moins de tournages dans la ville citée, et un visage de mannequin copié sans accord.",
+    "url": "https://www.instagram.com/reel/DfP1bd5G5lG/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "Instagram (franceinfo)"
+  },
+  {
+    "id": 535,
+    "title": "Désanthropomorphiser l'IA",
+    "desc": "Hubert Guillaud plaide pour désanthropomorphiser l'IA, dans le vocabulaire comme dans le « je » des chatbots.",
+    "url": "https://danslesalgorithmes.net/2026/11/05/desanthropomorphiser-lia/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "philosophie",
+    "source": "Dans les algorithmes"
+  },
+  {
+    "id": 536,
+    "title": "Peut-on être cruel envers une machine ?",
+    "desc": "Emmanuel Carré s'interroge sur la règle qui interdira la cruauté envers Claude dès le 12 novembre et sur ce qu'elle dit de nous.",
+    "url": "https://theconversation.com/peut-on-etre-cruel-envers-une-machine-295370",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "philosophie",
+    "source": "The Conversation"
+  },
+  {
+    "id": 537,
+    "title": "État des lieux d'initiatives en littératie de l'IA pour le personnel enseignant et les élèves",
+    "desc": "Obvia publie un état des lieux exploratoire des initiatives de formation à l'IA pour les enseignants et les élèves.",
+    "url": "https://www.obvia.ca/ressources/etat-des-lieux-dinitiatives-en-litteratie-de-lia-pour-le-personnel-enseignant-et-les-eleves",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "education",
+    "source": "Obvia"
+  },
+  {
+    "id": 538,
+    "title": "Grandir avec l'IA : l'enjeu n'est pas la compétition mais l'hybridation, selon Raphaël Gaillard",
+    "desc": "Raphaël Gaillard, psychiatre, plaide pour l'hybridation plutôt que la compétition, et pour consolider lecture et écriture avant l'IA.",
+    "url": "https://www.ludomag.com/2026/10/30/grandir-avec-lia-lenjeu-nest-pas-la-competition-mais-lhybridation-selon-raphael-gaillard/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "education",
+    "source": "Ludomag"
+  },
+  {
+    "id": 539,
+    "title": "Google Is Holding Its Search Engine Hostage From Schools That Don't Want AI",
+    "desc": "Google désactive Gemini par défaut pour les comptes d'élèves, mais les écoles qui refusent l'IA perdent aussi l'accès à Google Search.",
+    "url": "https://gizmodo.com/google-is-holding-its-search-engine-hostage-from-schools-that-dont-want-ai-2000834544",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "education",
+    "source": "Gizmodo"
+  },
+  {
+    "id": 540,
+    "title": "Première affaire d'IA générative devant la CJUE (Like Company c. Google)",
+    "desc": "Conclusions de l'avocat général Szpunar : un chatbot peut, dans certaines circonstances, violer les droits d'un éditeur de presse.",
+    "url": "https://www.linkedin.com/posts/ai-cjeu-gemini-ugcPost-7523313083851653120-Td3S/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "droit",
+    "source": "LinkedIn (Cour de justice de l'Union européenne)"
+  },
+  {
+    "id": 541,
+    "title": "Conclusions de l'avocat général dans l'affaire C-250/25 (Like Company)",
+    "desc": "Communiqué de la Cour : conclusions du 3 novembre 2026, qui ne lient pas la Cour, sur la première affaire relative à l'IA générative.",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155fr.pdf",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "droit",
+    "source": "Cour de justice de l'Union européenne"
+  },
+  {
+    "id": 542,
+    "title": "Première affaire relative à l'IA devant la CJUE",
+    "desc": "Marc Rees relaie le communiqué de la Cour sur la première affaire relative à l'IA générative et les conclusions de l'avocat général Szpunar.",
+    "url": "https://www.linkedin.com/posts/marc-rees-003543b_important-premi%C3%A8re-affaire-relative-%C3%A0-lia-share-7523307585173790720-ScQB/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "droit",
+    "source": "LinkedIn (Marc Rees)"
+  },
+  {
+    "id": 543,
+    "title": "How AI agents shape experts' judgment calls",
+    "desc": "50 analystes aidés d'un agent suivent son orientation, tirée au sort, dans 86 % des choix ; 77 % reprennent ses arguments, 15 % le créditent.",
+    "url": "https://www.anthropic.com/research/agents-judgment-calls",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "etudes",
+    "source": "Anthropic"
+  },
+  {
+    "id": 544,
+    "title": "Human in the loop",
+    "desc": "Samuel Henry relaie l'étude d'Anthropic et recommande de former son jugement avant de consulter l'IA.",
+    "url": "https://www.linkedin.com/posts/samuel-henry-62881285_%F0%9D%91%AF%F0%9D%92%96%F0%9D%92%8E%F0%9D%92%82%F0%9D%92%8F-%F0%9D%92%8A%F0%9D%92%8F-%F0%9D%92%95%F0%9D%92%89%F0%9D%92%86-%F0%9D%92%8D%F0%9D%92%90%F0%9D%92%90%F0%9D%92%91-ugcPost-7521460677279010816-xc0D/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "etudes",
+    "source": "LinkedIn (Samuel Henry)"
   }
 ]

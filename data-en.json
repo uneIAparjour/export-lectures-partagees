@@ -5208,5 +5208,235 @@
     "letter": 52,
     "cat": "etudes",
     "source": "LinkedIn (Alexandra Barberet)"
+  },
+  {
+    "id": 522,
+    "title": "Data centers in France: the smokescreen of “digital sovereignty”",
+    "desc": "Over 90% of the electrical capacity reserved for data centers goes to non-European players (National Assembly inquiry commission).",
+    "url": "https://bonpote.com/data-centers-en-france-lenfumage-de-la-souverainete-numerique/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "geopolitique",
+    "source": "Bon Pote"
+  },
+  {
+    "id": 523,
+    "title": "Generative AI: what is the real environmental impact and how to regulate it?",
+    "desc": "ADEME opinion: data centers' electricity consumption in France could be multiplied by 3.7 by 2035.",
+    "url": "https://infos.ademe.fr/societe-politiques-publiques/2026/ia-generative-quel-impact-environnemental-reel-et-comment-lencadrer/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "geopolitique",
+    "source": "ADEME"
+  },
+  {
+    "id": 524,
+    "title": "2026 barometer: young people, bullying and AI",
+    "desc": "e-Enfance / 3018 barometer: one in four young people turns to AI when bullied; over 8 in 10 victims who used it say it helped.",
+    "url": "https://www.linkedin.com/posts/lassociation-e-enfance-3018-dans-les-m%C3%A9dias-ugcPost-7522962430205911040-hY87/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "LinkedIn (e-Enfance / 3018)"
+  },
+  {
+    "id": 525,
+    "title": "Will AI decide the next election?",
+    "desc": "16% of French voters used AI to choose in the last municipal elections (Terra Nova); warning about chatbots designed to create attachment.",
+    "url": "https://www.linkedin.com/posts/nadia-guerouaou-phd-004b28224_lia-fera-t-elle-la-prochaine-%C3%A9lection-ugcPost-7522952385586102274-D4r5/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "LinkedIn (Nadia Guerouaou)"
+  },
+  {
+    "id": 526,
+    "title": "Can we refuse to use artificial intelligence?",
+    "desc": "In the US, two employees obtained an exemption from using AI at work, and mathematicians pledge to do without it.",
+    "url": "https://mondenumerique.info/podcast/monde-numerique/episode/peut-on-refuser-dutiliser-lintelligence-artificielle-zoom-tech",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "Monde Numérique"
+  },
+  {
+    "id": 527,
+    "title": "ALS: when artificial intelligence lets patients regain their voice",
+    "desc": "Thanks to Kyutai, Olivier Goy, who has ALS, talks with his own voice, reproduced from a 2019 recording.",
+    "url": "https://www.la-croix.com/societe/maladie-de-charcot-quand-l-intelligence-artificielle-permet-aux-patients-de-retrouver-leur-voix-20261102",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "ethique",
+    "source": "La Croix"
+  },
+  {
+    "id": 528,
+    "title": "Outlier, Scale AI: the hidden side of annotation work",
+    "desc": "Thomas Le Bonniec's study (35 workers, 12 EU countries) on Outlier: educated, precarious annotators required to provide ID and selfies.",
+    "url": "https://www.youtube.com/watch?v=xqbTKvlLaU0",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "travail",
+    "source": "YouTube (Journal l'Humanité)"
+  },
+  {
+    "id": 529,
+    "title": "AI and Territories summit: the Loiret's “open book”",
+    "desc": "The Loiret département presents its approach as an audio “open book”: governance, training, charter, supported uses, 100% local tools.",
+    "url": "https://www.linkedin.com/posts/sandrine-g%C3%A9rard-562b8415b_aux-assises-de-lia-et-des-territoires-ce-ugcPost-7523818413345906688-owg6/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "travail",
+    "source": "LinkedIn (Sandrine Gérard)"
+  },
+  {
+    "id": 530,
+    "title": "Neither 0 nor 1: what the Orélien affair reveals",
+    "desc": "After the withdrawal of Orélien's novel from the Goncourt selection, Mathieu Hétu proposes six levels of AI use between “human” and “machine”.",
+    "url": "https://www.linkedin.com/pulse/ni-0-1-ce-que-laffaire-or%C3%A9lien-expose-sur-la-relation-mathieu-h%C3%A9tu-n2exc/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "LinkedIn (Mathieu Hétu)"
+  },
+  {
+    "id": 531,
+    "title": "The absence of AI cannot be proven",
+    "desc": "The Orélien affair shows what awaits institutions: judging AI use in a written work without rules set in advance.",
+    "url": "https://christianecaneva.substack.com/p/labsence-dia-ne-se-prouve-pas",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "Substack (Christiane Caneva)"
+  },
+  {
+    "id": 532,
+    "title": "Would Homer be accused today of writing the Iliad with an AI?",
+    "desc": "Samuel Lequette defends a work's right to be judged without its author having to account for how it was made.",
+    "url": "https://actualitte.com/article/134865/humeurs/homere-serait-il-aujourd-hui-accuse-d-avoir-ecrit-l-iliade-avec-une-ia",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "ActuaLitté"
+  },
+  {
+    "id": 533,
+    "title": "AI-generated advertising posters in Paris",
+    "desc": "AI-generated advertising posters, judged “soulless” by a graphic designer, while the campaign manager embraces the effect.",
+    "url": "https://www.instagram.com/reel/DfNiuzaDwDC/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "Instagram (Brut)"
+  },
+  {
+    "id": 534,
+    "title": "China: mini-series entirely generated by AI",
+    "desc": "Mini-series entirely generated by AI, half as many shoots in the city cited, and a model's face copied without consent.",
+    "url": "https://www.instagram.com/reel/DfP1bd5G5lG/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "creation",
+    "source": "Instagram (franceinfo)"
+  },
+  {
+    "id": 535,
+    "title": "De-anthropomorphizing AI",
+    "desc": "Hubert Guillaud argues for de-anthropomorphizing AI, in vocabulary as well as in chatbots' “I”.",
+    "url": "https://danslesalgorithmes.net/2026/11/05/desanthropomorphiser-lia/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "philosophie",
+    "source": "Dans les algorithmes"
+  },
+  {
+    "id": 536,
+    "title": "Can we be cruel to a machine?",
+    "desc": "Emmanuel Carré questions the rule that will ban cruelty toward Claude from 12 November and what it says about us.",
+    "url": "https://theconversation.com/peut-on-etre-cruel-envers-une-machine-295370",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "philosophie",
+    "source": "The Conversation"
+  },
+  {
+    "id": 537,
+    "title": "Overview of AI literacy initiatives for teachers and students",
+    "desc": "Obvia publishes an exploratory overview of AI training initiatives for teachers and students.",
+    "url": "https://www.obvia.ca/ressources/etat-des-lieux-dinitiatives-en-litteratie-de-lia-pour-le-personnel-enseignant-et-les-eleves",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "education",
+    "source": "Obvia"
+  },
+  {
+    "id": 538,
+    "title": "Growing up with AI: the issue is not competition but hybridization, says Raphaël Gaillard",
+    "desc": "Psychiatrist Raphaël Gaillard argues for hybridization rather than competition, and for consolidating reading and writing before AI.",
+    "url": "https://www.ludomag.com/2026/10/30/grandir-avec-lia-lenjeu-nest-pas-la-competition-mais-lhybridation-selon-raphael-gaillard/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "education",
+    "source": "Ludomag"
+  },
+  {
+    "id": 539,
+    "title": "Google Is Holding Its Search Engine Hostage From Schools That Don't Want AI",
+    "desc": "Google turns Gemini off by default for student accounts, but schools that refuse AI also lose access to Google Search.",
+    "url": "https://gizmodo.com/google-is-holding-its-search-engine-hostage-from-schools-that-dont-want-ai-2000834544",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "education",
+    "source": "Gizmodo"
+  },
+  {
+    "id": 540,
+    "title": "First generative AI case before the CJEU (Like Company v Google)",
+    "desc": "Advocate General Szpunar's opinion: a chatbot may, in certain circumstances, infringe a press publisher's rights.",
+    "url": "https://www.linkedin.com/posts/ai-cjeu-gemini-ugcPost-7523313083851653120-Td3S/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "droit",
+    "source": "LinkedIn (Cour de justice de l'Union européenne)"
+  },
+  {
+    "id": 541,
+    "title": "Advocate General's opinion in Case C-250/25 (Like Company)",
+    "desc": "Court press release: opinion of 3 November 2026, which does not bind the Court, in the first case on generative AI.",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155fr.pdf",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "droit",
+    "source": "Cour de justice de l'Union européenne"
+  },
+  {
+    "id": 542,
+    "title": "First AI case before the CJEU",
+    "desc": "Marc Rees relays the Court's press release on the first generative AI case and Advocate General Szpunar's opinion.",
+    "url": "https://www.linkedin.com/posts/marc-rees-003543b_important-premi%C3%A8re-affaire-relative-%C3%A0-lia-share-7523307585173790720-ScQB/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "droit",
+    "source": "LinkedIn (Marc Rees)"
+  },
+  {
+    "id": 543,
+    "title": "How AI agents shape experts' judgment calls",
+    "desc": "50 analysts aided by an agent follow its randomly assigned lean in 86% of choices; 77% reuse its arguments, 15% credit it.",
+    "url": "https://www.anthropic.com/research/agents-judgment-calls",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "etudes",
+    "source": "Anthropic"
+  },
+  {
+    "id": 544,
+    "title": "Human in the loop",
+    "desc": "Samuel Henry relays Anthropic's study and recommends forming your own judgment before consulting AI.",
+    "url": "https://www.linkedin.com/posts/samuel-henry-62881285_%F0%9D%91%AF%F0%9D%92%96%F0%9D%92%8E%F0%9D%92%82%F0%9D%92%8F-%F0%9D%92%8A%F0%9D%92%8F-%F0%9D%92%95%F0%9D%92%89%F0%9D%92%86-%F0%9D%92%8D%F0%9D%92%90%F0%9D%92%90%F0%9D%92%91-ugcPost-7521460677279010816-xc0D/",
+    "date": "2026-11-07",
+    "letter": 53,
+    "cat": "etudes",
+    "source": "LinkedIn (Samuel Henry)"
   }
 ]
