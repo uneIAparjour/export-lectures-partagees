@@ -5438,5 +5438,245 @@
     "letter": 53,
     "cat": "etudes",
     "source": "LinkedIn (Samuel Henry)"
+  },
+  {
+    "id": 545,
+    "title": "Paris Call for AI Safety",
+    "desc": "Signed on 9 November by over 15 states, 10 companies and 7 organisations: a common framework for assessing AI risks.",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/11/09/appel-de-paris-pour-la-securite-de-lintelligence-artificielle",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "geopolitique",
+    "source": "Élysée"
+  },
+  {
+    "id": 546,
+    "title": "Emmanuel Macron gets the AI kings to sign an international commitment",
+    "desc": "Paris Call: leading AI developers commit to disclosing their models' capabilities and risks, with no sanctions foreseen.",
+    "url": "https://www.01net.com/actualites/emmanuel-macron-fait-signer-un-engagement-international-aux-rois-de-lia.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "geopolitique",
+    "source": "01net"
+  },
+  {
+    "id": 547,
+    "title": "Moonshot AI and 8,000 Nvidia Blackwell chips in Europe",
+    "desc": "Moonshot AI reportedly seeks to rent 8,000 Blackwell chips in European data centres to bypass US export restrictions.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/pour-contourner-les-sanctions-et-utiliser-8-000-puces-ia-nvidia-blackwell-la-chine-compte-sur-une-faille-europeenne-qui-lui-donnera-acces-a-la-puissance-de-centres-de-donnees-installes-en-europe-n266831.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "geopolitique",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 548,
+    "title": "Presentation of the expert commission report on generative AI and vulnerabilities",
+    "desc": "Report \"Protect without preventing\": cognitive delegation, emotional dependence linked to sycophancy, digital violence among young people.",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/11/10/remise-du-rapport-de-la-commission-dexperts-ia-generative-et-vulnerabilites",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "ethique",
+    "source": "Élysée"
+  },
+  {
+    "id": 549,
+    "title": "Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative",
+    "desc": "Report by the AI and Digital Council handed to the Élysée on vulnerabilities linked to generative AI.",
+    "url": "https://www.elysee.fr/admin/upload/default/0001/20/eaaf28c592b0cc1e10cdeaa5ba0c0e9f4d746543.pdf",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "ethique",
+    "source": "Élysée"
+  },
+  {
+    "id": 550,
+    "title": "Our vulnerabilities to generative AI: what the report handed to the Élysée contains",
+    "desc": "Next details the report: cognitive delegation, sycophancy, emotional dependence and digital violence.",
+    "url": "https://next.ink/266667/nos-vulnerabilites-face-a-lia-generative-ce-que-contient-le-rapport-remis-a-lelysee/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "ethique",
+    "source": "Next"
+  },
+  {
+    "id": 551,
+    "title": "US productivity and AI",
+    "desc": "John Burn-Murdoch disputes that the rise in US productivity comes from AI: it starts in 2020 and appears in no other rich country.",
+    "url": "https://x.com/jburnmurdoch/status/2116909316556877975",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "travail",
+    "source": "X (John Burn-Murdoch)"
+  },
+  {
+    "id": 552,
+    "title": "Counter-intuitive article by John Burn-Murdoch",
+    "desc": "Benoît Raphaël relays John Burn-Murdoch's analysis of the origin of the rise in US productivity.",
+    "url": "https://www.linkedin.com/posts/benoitraphael_article-contre-intuitif-de-john-burn-murdoch-ugcPost-7522905126437740544-Z12o/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "travail",
+    "source": "LinkedIn (Benoît Raphaël)"
+  },
+  {
+    "id": 553,
+    "title": "AI like Google AI Overviews relies on pillaging",
+    "desc": "Gaspard Koenig sees AI Overviews as pillage calling for copyright to be respected; major news sites lose nearly a quarter of their visits.",
+    "url": "https://www.linkedin.com/posts/gaspard-koenig-36b49647_les-ia-comme-google-overview-reposent-sur-share-7525844986886627329-uS5Z/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "LinkedIn (Gaspard Koenig)"
+  },
+  {
+    "id": 554,
+    "title": "The New York Times sues Brave for using its articles without permission",
+    "desc": "The New York Times sues Brave over the unauthorised use of its articles.",
+    "url": "https://siecledigital.fr/2026/11/03/le-new-york-times-poursuit-brave-pour-avoir-utilise-ses-articles-sans-autorisation/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 555,
+    "title": "Norwegian media win a first victory against Meta and its AI",
+    "desc": "Norwegian media obtain the suspension of Meta's new AI terms.",
+    "url": "https://siecledigital.fr/2026/10/29/des-medias-norvegiens-remportent-une-premiere-victoire-contre-meta-et-son-ia/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 556,
+    "title": "Extra fingers in the Dior ad: its director answers AI accusations",
+    "desc": "Dior's Christmas film: automated interpolation on a small part of the images, no generative AI according to the director.",
+    "url": "https://www.clubic.com/actualite-638314-des-doigts-en-trop-dans-la-pub-dior-son-realisateur-repond-aux-accusations-d-ia.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Clubic"
+  },
+  {
+    "id": 557,
+    "title": "Amid widespread distrust, Disney bets on Adobe's AI",
+    "desc": "Disney signs a deal with Adobe for models trained on its own universes.",
+    "url": "https://next.ink/266705/sur-fond-de-defiance-generalisee-disney-mise-sur-lia-dadobe/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Next"
+  },
+  {
+    "id": 558,
+    "title": "The AI bubble hits reality",
+    "desc": "The Nasdaq lost 5.5% on 5 November, nearly 2,500 billion dollars of market capitalisation wiped out.",
+    "url": "https://www.lemonde.fr/idees/article/2026/11/07/la-bulle-de-l-ia-se-heurte-a-la-realite_6808268_3232.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Le Monde"
+  },
+  {
+    "id": 559,
+    "title": "Fears of an AI bubble grow and several major banks become more cautious",
+    "desc": "Banks tighten financing for new data centres.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/la-crainte-d-une-bulle-ia-grandit-et-plusieurs-grandes-banques-deviennent-plus-prudentes-lorsqu-il-faut-financer-de-nouveaux-centres-de-donnees-n267003.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 560,
+    "title": "Anthropic finally values itself at 1,000 billion for its IPO",
+    "desc": "Anthropic aims for a valuation of about 1,000 billion dollars for its IPO.",
+    "url": "https://next.ink/266653/anthropic-se-valorise-finalement-1-000-milliards-pour-son-introduction-en-bourse/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Next"
+  },
+  {
+    "id": 561,
+    "title": "Almost a general AI: Anthropic launches Claude Fable 5.2, which coded an operating system in eight days",
+    "desc": "Claude Fable 5.2, faster and cheaper: demo of 1,000 sub-agents writing an operating system in eight days.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/presque-une-ia-generale-anthropic-lance-claude-fable-5-2-qui-a-code-un-systeme-d-exploitation-en-huit-jours-n267128.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 562,
+    "title": "Human attention and AI agents",
+    "desc": "Maxence Freixa argues for agents that only ask for human validation on irreversible actions, to spare attention.",
+    "url": "https://usabilis.com/attention-humaine-agents-ia/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Usabilis"
+  },
+  {
+    "id": 563,
+    "title": "Data Publica 2026 barometer: AI on pause, data culture on the rise",
+    "desc": "Barometer of 382 local authorities: 56% have an AI project, 39% see time savings, 15% factor in sovereignty.",
+    "url": "https://www.banquedesterritoires.fr/barometre-data-publica-2026-lia-en-pause-la-culture-data-en-hausse",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Banque des Territoires"
+  },
+  {
+    "id": 564,
+    "title": "Data Publica 2026 barometer",
+    "desc": "Full barometer from the Data Publica Observatory covering 382 local authorities.",
+    "url": "https://observatoire.data-publica.eu/wp-content/uploads/2026/11/Barometre_2026.pdf",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Data Publica"
+  },
+  {
+    "id": 565,
+    "title": "Territoires d'IA: Data Publica barometer",
+    "desc": "Nicolas Turcat relays the Data Publica 2026 barometer results on AI in local authorities.",
+    "url": "https://www.linkedin.com/posts/nicolasturcat_territoiresdia-intelligenceartificielle-collectivitaezs-ugcPost-7525879327150764035-IuOr/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "LinkedIn (Nicolas Turcat)"
+  },
+  {
+    "id": 566,
+    "title": "AI speeds up research, but not necessarily discoveries",
+    "desc": "Google and MIT study of 637 researchers: about seven hours saved per week, but more untested hypotheses.",
+    "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-ia-accelere-recherche-mais-pas-forcement-decouvertes-paradoxe-devrait-nous-faire-reflechir-139149/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Futura"
+  },
+  {
+    "id": 567,
+    "title": "What does AI think of humanity? The best AIs all point to the same weaknesses",
+    "desc": "ModelCompare: 35 of 41 answers from 14 models say humans follow their group rather than the truth.",
+    "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-pense-intelligence-artificielle-humanite-meilleures-ia-pointent-toutes-memes-faiblesses-138979/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Futura"
+  },
+  {
+    "id": 568,
+    "title": "AI models' most controversial take on humans",
+    "desc": "ModelCompare study: 14 models give the most provocative opinion on humans, 35 of 41 answers converge.",
+    "url": "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "ModelCompare"
   }
 ]

@@ -5438,5 +5438,245 @@
     "letter": 53,
     "cat": "etudes",
     "source": "LinkedIn (Samuel Henry)"
+  },
+  {
+    "id": 545,
+    "title": "Appel de Paris pour la sécurité de l'intelligence artificielle",
+    "desc": "Signé le 9 novembre par plus de 15 États, 10 entreprises et 7 organisations : un cadre commun d'évaluation des risques de l'IA.",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/11/09/appel-de-paris-pour-la-securite-de-lintelligence-artificielle",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "geopolitique",
+    "source": "Élysée"
+  },
+  {
+    "id": 546,
+    "title": "Emmanuel Macron fait signer un engagement international aux rois de l'IA",
+    "desc": "Appel de Paris : engagement de grands éditeurs à publier capacités et risques de leurs modèles, sans sanction prévue.",
+    "url": "https://www.01net.com/actualites/emmanuel-macron-fait-signer-un-engagement-international-aux-rois-de-lia.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "geopolitique",
+    "source": "01net"
+  },
+  {
+    "id": 547,
+    "title": "Moonshot AI et 8 000 puces Nvidia Blackwell en Europe",
+    "desc": "Moonshot AI chercherait à louer 8 000 puces Blackwell dans des centres de données européens pour contourner les restrictions américaines.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/pour-contourner-les-sanctions-et-utiliser-8-000-puces-ia-nvidia-blackwell-la-chine-compte-sur-une-faille-europeenne-qui-lui-donnera-acces-a-la-puissance-de-centres-de-donnees-installes-en-europe-n266831.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "geopolitique",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 548,
+    "title": "Remise du rapport de la commission d'experts IA générative et vulnérabilités",
+    "desc": "Rapport « Protéger sans empêcher » : délégation cognitive, dépendance émotionnelle liée à la flagornerie, violences numériques chez les jeunes.",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/11/10/remise-du-rapport-de-la-commission-dexperts-ia-generative-et-vulnerabilites",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "ethique",
+    "source": "Élysée"
+  },
+  {
+    "id": 549,
+    "title": "Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative",
+    "desc": "Rapport du Conseil de l'IA et du numérique remis à l'Élysée sur les vulnérabilités liées à l'IA générative.",
+    "url": "https://www.elysee.fr/admin/upload/default/0001/20/eaaf28c592b0cc1e10cdeaa5ba0c0e9f4d746543.pdf",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "ethique",
+    "source": "Élysée"
+  },
+  {
+    "id": 550,
+    "title": "Nos vulnérabilités face à l'IA générative : ce que contient le rapport remis à l'Élysée",
+    "desc": "Next détaille le rapport : délégation cognitive, flagornerie, dépendance émotionnelle et violences numériques.",
+    "url": "https://next.ink/266667/nos-vulnerabilites-face-a-lia-generative-ce-que-contient-le-rapport-remis-a-lelysee/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "ethique",
+    "source": "Next"
+  },
+  {
+    "id": 551,
+    "title": "La productivité américaine et l'IA",
+    "desc": "John Burn-Murdoch conteste que la hausse de productivité américaine vienne de l'IA : elle débute en 2020 et n'apparaît dans aucun autre pays riche.",
+    "url": "https://x.com/jburnmurdoch/status/2116909316556877975",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "travail",
+    "source": "X (John Burn-Murdoch)"
+  },
+  {
+    "id": 552,
+    "title": "Article contre-intuitif de John Burn-Murdoch",
+    "desc": "Benoît Raphaël relaie l'analyse de John Burn-Murdoch sur l'origine de la hausse de productivité américaine.",
+    "url": "https://www.linkedin.com/posts/benoitraphael_article-contre-intuitif-de-john-burn-murdoch-ugcPost-7522905126437740544-Z12o/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "travail",
+    "source": "LinkedIn (Benoît Raphaël)"
+  },
+  {
+    "id": 553,
+    "title": "Les IA comme Google AI Overviews reposent sur le pillage",
+    "desc": "Gaspard Koenig voit dans AI Overviews un pillage qui appelle le respect du droit d'auteur ; les sites d'info perdent près d'un quart de visites.",
+    "url": "https://www.linkedin.com/posts/gaspard-koenig-36b49647_les-ia-comme-google-overview-reposent-sur-share-7525844986886627329-uS5Z/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "LinkedIn (Gaspard Koenig)"
+  },
+  {
+    "id": 554,
+    "title": "Le New York Times poursuit Brave pour avoir utilisé ses articles sans autorisation",
+    "desc": "Le New York Times attaque Brave pour l'utilisation de ses articles sans autorisation.",
+    "url": "https://siecledigital.fr/2026/11/03/le-new-york-times-poursuit-brave-pour-avoir-utilise-ses-articles-sans-autorisation/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 555,
+    "title": "Des médias norvégiens remportent une première victoire contre Meta et son IA",
+    "desc": "Des médias norvégiens obtiennent la suspension des nouvelles conditions de Meta pour son IA.",
+    "url": "https://siecledigital.fr/2026/10/29/des-medias-norvegiens-remportent-une-premiere-victoire-contre-meta-et-son-ia/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 556,
+    "title": "Des doigts en trop dans la pub Dior : son réalisateur répond aux accusations d'IA",
+    "desc": "Le film de Noël de Dior : interpolation automatisée sur une petite partie des images, sans IA générative selon le réalisateur.",
+    "url": "https://www.clubic.com/actualite-638314-des-doigts-en-trop-dans-la-pub-dior-son-realisateur-repond-aux-accusations-d-ia.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Clubic"
+  },
+  {
+    "id": 557,
+    "title": "Sur fond de défiance généralisée, Disney mise sur l'IA d'Adobe",
+    "desc": "Disney signe un accord avec Adobe pour des modèles entraînés sur ses propres univers.",
+    "url": "https://next.ink/266705/sur-fond-de-defiance-generalisee-disney-mise-sur-lia-dadobe/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "creation",
+    "source": "Next"
+  },
+  {
+    "id": 558,
+    "title": "La bulle de l'IA se heurte à la réalité",
+    "desc": "Le Nasdaq a perdu 5,5 % le 5 novembre, près de 2 500 milliards de dollars de capitalisation effacés.",
+    "url": "https://www.lemonde.fr/idees/article/2026/11/07/la-bulle-de-l-ia-se-heurte-a-la-realite_6808268_3232.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Le Monde"
+  },
+  {
+    "id": 559,
+    "title": "La crainte d'une bulle IA grandit et plusieurs grandes banques deviennent plus prudentes",
+    "desc": "Les banques durcissent le financement des nouveaux centres de données.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/la-crainte-d-une-bulle-ia-grandit-et-plusieurs-grandes-banques-deviennent-plus-prudentes-lorsqu-il-faut-financer-de-nouveaux-centres-de-donnees-n267003.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 560,
+    "title": "Anthropic se valorise finalement 1 000 milliards pour son introduction en bourse",
+    "desc": "Anthropic vise une valorisation d'environ 1 000 milliards de dollars pour son introduction en bourse.",
+    "url": "https://next.ink/266653/anthropic-se-valorise-finalement-1-000-milliards-pour-son-introduction-en-bourse/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Next"
+  },
+  {
+    "id": 561,
+    "title": "Presque une IA générale : Anthropic lance Claude Fable 5.2, qui a codé un système d'exploitation en huit jours",
+    "desc": "Claude Fable 5.2, plus rapide et moins cher : démonstration de 1 000 sous-agents écrivant un système d'exploitation en huit jours.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/presque-une-ia-generale-anthropic-lance-claude-fable-5-2-qui-a-code-un-systeme-d-exploitation-en-huit-jours-n267128.html",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 562,
+    "title": "Attention humaine et agents IA",
+    "desc": "Maxence Freixa plaide pour des agents qui ne demandent une validation humaine que pour les actions irréversibles, afin de ménager l'attention.",
+    "url": "https://usabilis.com/attention-humaine-agents-ia/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "technique",
+    "source": "Usabilis"
+  },
+  {
+    "id": 563,
+    "title": "Baromètre Data Publica 2026 : l'IA en pause, la culture data en hausse",
+    "desc": "Baromètre auprès de 382 collectivités : 56 % ont un projet d'IA, 39 % constatent des gains de temps, 15 % intègrent la souveraineté.",
+    "url": "https://www.banquedesterritoires.fr/barometre-data-publica-2026-lia-en-pause-la-culture-data-en-hausse",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Banque des Territoires"
+  },
+  {
+    "id": 564,
+    "title": "Baromètre Data Publica 2026",
+    "desc": "Baromètre complet de l'Observatoire Data Publica auprès de 382 collectivités.",
+    "url": "https://observatoire.data-publica.eu/wp-content/uploads/2026/11/Barometre_2026.pdf",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Data Publica"
+  },
+  {
+    "id": 565,
+    "title": "Territoires d'IA : baromètre Data Publica",
+    "desc": "Nicolas Turcat relaie les résultats du baromètre Data Publica 2026 sur l'IA dans les collectivités.",
+    "url": "https://www.linkedin.com/posts/nicolasturcat_territoiresdia-intelligenceartificielle-collectivitaezs-ugcPost-7525879327150764035-IuOr/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "LinkedIn (Nicolas Turcat)"
+  },
+  {
+    "id": 566,
+    "title": "L'IA accélère la recherche, mais pas forcément les découvertes",
+    "desc": "Étude Google et MIT auprès de 637 chercheurs : environ sept heures gagnées par semaine, mais plus d'hypothèses non testées.",
+    "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-ia-accelere-recherche-mais-pas-forcement-decouvertes-paradoxe-devrait-nous-faire-reflechir-139149/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Futura"
+  },
+  {
+    "id": 567,
+    "title": "Que pense l'IA de l'humanité ? Les meilleures IA pointent toutes les mêmes faiblesses",
+    "desc": "ModelCompare : 35 réponses sur 41 de 14 modèles disent que les humains suivent leur groupe plutôt que la vérité.",
+    "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-pense-intelligence-artificielle-humanite-meilleures-ia-pointent-toutes-memes-faiblesses-138979/",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "Futura"
+  },
+  {
+    "id": 568,
+    "title": "AI models' most controversial take on humans",
+    "desc": "Étude ModelCompare : 14 modèles formulent l'opinion la plus provocante sur les humains, 35 réponses sur 41 convergent.",
+    "url": "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans",
+    "date": "2026-11-14",
+    "letter": 54,
+    "cat": "etudes",
+    "source": "ModelCompare"
   }
 ]
