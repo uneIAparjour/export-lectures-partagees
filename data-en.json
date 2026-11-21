@@ -5678,5 +5678,195 @@
     "letter": 54,
     "cat": "etudes",
     "source": "ModelCompare"
+  },
+  {
+    "id": 569,
+    "title": "Donald Trump rejects any global regulation of artificial intelligence",
+    "desc": "At the APEC summit in Shenzhen, Donald Trump rejected any global regulation of artificial intelligence.",
+    "url": "https://siecledigital.fr/2026/11/20/donald-trump-refuse-toute-reglementation-mondiale-de-lintelligence-artificielle/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "geopolitique",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 570,
+    "title": "AI Answers. You Decide.",
+    "desc": "Media and information literacy guide for the age of AI, aimed at educators: five units, activities designed first for 13-15 year olds, in English.",
+    "url": "https://www.unesco.org/en/articles/ai-answers-you-decide",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "ethique",
+    "source": "UNESCO"
+  },
+  {
+    "id": 571,
+    "title": "AI Answers. You Decide.",
+    "desc": "UNESCO's media and information literacy guide for the age of AI, spotted by Rochane Kherbouche.",
+    "url": "https://www.linkedin.com/posts/rochanekherbouche_esprit-critique-ugcPost-7526886411896008704-Z33E/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "ethique",
+    "source": "LinkedIn (Rochane Kherbouche)"
+  },
+  {
+    "id": 572,
+    "title": "Albert Moukheiber: epistemic vigilance and chatbots",
+    "desc": "Why we correct chatbot answers poorly: epistemic vigilance, which works with humans, does not kick in with a tool. He also discusses sycophancy.",
+    "url": "https://www.youtube.com/watch?v=eglGj1zsfxA",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "ethique",
+    "source": "YouTube"
+  },
+  {
+    "id": 573,
+    "title": "Four in ten French employers use or test AI",
+    "desc": "According to the France Travail observatory (16,000 respondents), 38% of French employers use or test AI.",
+    "url": "https://www.actuia.com/actualite/quatre-employeurs-francais-sur-dix-utilisent-ou-testent-lia/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "travail",
+    "source": "ActuIA"
+  },
+  {
+    "id": 574,
+    "title": "AI and jobs: four years after ChatGPT's launch, job offers in the most exposed occupations are falling",
+    "desc": "25,000 fewer job offers in the third quarter in the occupations most exposed to AI, with no causal link established.",
+    "url": "https://www.coface.com/fr/actualites-economie-conseils-d-experts/ia-et-emploi-quatre-ans-apres-le-lancement-de-chatgpt-les-offres-d-emploi-des-metiers-les-plus-exposes-decrochent",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "travail",
+    "source": "Coface"
+  },
+  {
+    "id": 575,
+    "title": "GTIG AI Threat Tracker",
+    "desc": "The Google Threat Intelligence Group publishes its November 16 AI Threat Tracker on malicious uses of AI.",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "securite",
+    "source": "Google (blog officiel)"
+  },
+  {
+    "id": 576,
+    "title": "GTIG AI Threat Tracker",
+    "desc": "The Google Threat Intelligence Group's November 16 report on malicious uses of AI, including cyberattacks on French websites.",
+    "url": "https://www.solutions-numeriques.com/?p=251645",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "securite",
+    "source": "Solutions Numériques"
+  },
+  {
+    "id": 577,
+    "title": "In Estonia, students use the school version of ChatGPT",
+    "desc": "All Estonian high school students have had ChatGPT Edu since the start of term: the ministry prefers to regulate AI rather than ban it, at about 6 million euros a year.",
+    "url": "https://www.franceinfo.fr/societe/education/en-estonie-les-eleves-utilisent-le-chatgpt-scolaire_8289680.html",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "education",
+    "source": "franceinfo"
+  },
+  {
+    "id": 578,
+    "title": "LVMH's media division signs a partnership with OpenAI",
+    "desc": "LVMH's media division, including Le Parisien and Les Échos, signs a partnership with OpenAI, with no amount disclosed.",
+    "url": "https://next.ink/brief-article/le-pole-medias-du-groupe-lvmh-signe-un-partenariat-avec-openai/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Next"
+  },
+  {
+    "id": 579,
+    "title": "Claudia",
+    "desc": "Open source virtual artist born from ten clips made with Claude, Midjourney, Seedance and Suno, presented as fan work not affiliated with Anthropic.",
+    "url": "https://claudia.gallery/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Claudia"
+  },
+  {
+    "id": 580,
+    "title": "How to create a video clip in 1h50",
+    "desc": "Making-of of Claudia: how a clip is produced with several generative AI tools.",
+    "url": "https://generationia.flint.media/p/comment-cr-er-un-clip-vid-o-en-1h50",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Generation IA (Flint)"
+  },
+  {
+    "id": 581,
+    "title": "The « Artificial » poster: a fake AI style made by humans",
+    "desc": "Neon unveils the poster for « Artificial », a film about Sam Altman: it imitates the style of AI-generated images but was made by humans (« Created by humans »).",
+    "url": "https://www.instagram.com/estherium__/reel/Df-df60BMpj/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Instagram (estherium__)"
+  },
+  {
+    "id": 582,
+    "title": "A math holy grail falls: an Anthropic researcher claims to have solved the Riemann hypothesis with Claude",
+    "desc": "Levent Alpöge, a mathematician at Anthropic, claims a proof of the Riemann hypothesis with Claude. It has not been validated.",
+    "url": "https://www.numerama.com/tech/2380265-un-graal-des-maths-tombe-un-chercheur-danthropic-revendique-avoir-resolu-lhypothese-de-riemann-avec-lia-claude.html",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "etudes",
+    "source": "Numerama"
+  },
+  {
+    "id": 583,
+    "title": "A few hours apart, two mathematicians announce the solution of one of the « Millennium Problems » thanks to AI",
+    "desc": "Another researcher claims a proof of the same hypothesis the same day. Neither proof has been validated.",
+    "url": "https://www.rfi.fr/fr/science/20261121-%C3%A0-quelques-heures-d-%C3%A9cart-deux-math%C3%A9maticiens-annoncent-la-r%C3%A9solution-d-un-des-probl%C3%A8mes-du-mill%C3%A9naire-gr%C3%A2ce-%C3%A0-l-ia",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "etudes",
+    "source": "RFI"
+  },
+  {
+    "id": 584,
+    "title": "The difficulty of getting an AI to say no",
+    "desc": "Probabilistic guardrails can be bypassed, also wrongly refuse legitimate requests and do not treat all political subjects the same way.",
+    "url": "https://danslesalgorithmes.net/2026/11/12/de-la-difficulte-a-faire-dire-non-a-lia/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "Dans les algorithmes (Hubert Guillaud)"
+  },
+  {
+    "id": 585,
+    "title": "Artificial intelligence: humanity's ultimate invention? | ARTE",
+    "desc": "Documentary focused on risks: Geoffrey Hinton's warnings, simulated blackmail tests, suicides linked to chatbot conversations, call for regulation.",
+    "url": "https://www.youtube.com/watch?v=U13RJUCAcxI",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "YouTube (ARTE)"
+  },
+  {
+    "id": 586,
+    "title": "AI, the investigation: at the dawn of a new era",
+    "desc": "Series from the Sismique podcast on artificial intelligence, in 10 episodes.",
+    "url": "https://www.sismique.fr/episodes/serie-ia-1-a-laube-dune-nouvelle-ere",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "Sismique"
+  },
+  {
+    "id": 587,
+    "title": "AI images, or trust according to Barthes",
+    "desc": "Anne Alombert explains, drawing on Barthes, that the risk of generated images is that we end up doubting all images.",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/images-en-ia-ou-la-confiance-selon-barthes-3524670",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "France Culture (Le Fil philo)"
   }
 ]

@@ -5678,5 +5678,195 @@
     "letter": 54,
     "cat": "etudes",
     "source": "ModelCompare"
+  },
+  {
+    "id": 569,
+    "title": "Donald Trump refuse toute réglementation mondiale de l'intelligence artificielle",
+    "desc": "Au sommet de l'APEC à Shenzhen, Donald Trump a refusé toute réglementation mondiale de l'intelligence artificielle.",
+    "url": "https://siecledigital.fr/2026/11/20/donald-trump-refuse-toute-reglementation-mondiale-de-lintelligence-artificielle/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "geopolitique",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 570,
+    "title": "AI Answers. You Decide.",
+    "desc": "Guide d'éducation aux médias et à l'information à l'ère de l'IA, destiné aux éducateurs : cinq unités, activités pensées d'abord pour les 13-15 ans, en anglais.",
+    "url": "https://www.unesco.org/en/articles/ai-answers-you-decide",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "ethique",
+    "source": "UNESCO"
+  },
+  {
+    "id": 571,
+    "title": "AI Answers. You Decide.",
+    "desc": "Guide d'éducation aux médias et à l'information de l'UNESCO à l'ère de l'IA, repéré par Rochane Kherbouche.",
+    "url": "https://www.linkedin.com/posts/rochanekherbouche_esprit-critique-ugcPost-7526886411896008704-Z33E/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "ethique",
+    "source": "LinkedIn (Rochane Kherbouche)"
+  },
+  {
+    "id": 572,
+    "title": "Albert Moukheiber : la vigilance épistémique face aux chatbots",
+    "desc": "Pourquoi nous corrigeons mal les réponses d'un chatbot : la vigilance épistémique, qui joue avec les humains, ne se déclenche pas avec un outil. Il aborde aussi la flagornerie.",
+    "url": "https://www.youtube.com/watch?v=eglGj1zsfxA",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "ethique",
+    "source": "YouTube"
+  },
+  {
+    "id": 573,
+    "title": "Quatre employeurs français sur dix utilisent ou testent l'IA",
+    "desc": "Selon l'observatoire France Travail (16 000 répondants), 38 % des employeurs français utilisent ou testent l'IA.",
+    "url": "https://www.actuia.com/actualite/quatre-employeurs-francais-sur-dix-utilisent-ou-testent-lia/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "travail",
+    "source": "ActuIA"
+  },
+  {
+    "id": 574,
+    "title": "IA et emploi : quatre ans après le lancement de ChatGPT, les offres d'emploi des métiers les plus exposés décrochent",
+    "desc": "25 000 offres d'emploi en moins au troisième trimestre dans les métiers les plus exposés à l'IA, sans lien de cause établi.",
+    "url": "https://www.coface.com/fr/actualites-economie-conseils-d-experts/ia-et-emploi-quatre-ans-apres-le-lancement-de-chatgpt-les-offres-d-emploi-des-metiers-les-plus-exposes-decrochent",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "travail",
+    "source": "Coface"
+  },
+  {
+    "id": 575,
+    "title": "GTIG AI Threat Tracker",
+    "desc": "Le Google Threat Intelligence Group publie son AI Threat Tracker du 16 novembre sur les usages malveillants de l'IA.",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "securite",
+    "source": "Google (blog officiel)"
+  },
+  {
+    "id": 576,
+    "title": "GTIG AI Threat Tracker",
+    "desc": "Le rapport du Google Threat Intelligence Group du 16 novembre sur les usages malveillants de l'IA, dont des cyberattaques contre des sites français.",
+    "url": "https://www.solutions-numeriques.com/?p=251645",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "securite",
+    "source": "Solutions Numériques"
+  },
+  {
+    "id": 577,
+    "title": "En Estonie, les élèves utilisent le ChatGPT scolaire",
+    "desc": "Tous les lycéens estoniens ont ChatGPT Edu depuis la rentrée : le ministère préfère encadrer l'IA plutôt que l'interdire, pour environ 6 millions d'euros par an.",
+    "url": "https://www.franceinfo.fr/societe/education/en-estonie-les-eleves-utilisent-le-chatgpt-scolaire_8289680.html",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "education",
+    "source": "franceinfo"
+  },
+  {
+    "id": 578,
+    "title": "Le pôle médias du groupe LVMH signe un partenariat avec OpenAI",
+    "desc": "Le pôle médias du groupe LVMH, dont Le Parisien et Les Échos, signe un partenariat avec OpenAI, sans montant annoncé.",
+    "url": "https://next.ink/brief-article/le-pole-medias-du-groupe-lvmh-signe-un-partenariat-avec-openai/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Next"
+  },
+  {
+    "id": 579,
+    "title": "Claudia",
+    "desc": "Artiste virtuelle open source née de dix clips réalisés avec Claude, Midjourney, Seedance et Suno, présentée comme un travail de fan non affilié à Anthropic.",
+    "url": "https://claudia.gallery/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Claudia"
+  },
+  {
+    "id": 580,
+    "title": "Comment créer un clip vidéo en 1h50",
+    "desc": "Making-of de Claudia : comment la fabrication d'un clip avec plusieurs IA génératives est détaillée.",
+    "url": "https://generationia.flint.media/p/comment-cr-er-un-clip-vid-o-en-1h50",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Generation IA (Flint)"
+  },
+  {
+    "id": 581,
+    "title": "L'affiche d'« Artificial » : un faux style IA fait par des humains",
+    "desc": "Neon dévoile l'affiche d'« Artificial », film sur Sam Altman : elle imite le style des images générées par IA mais est réalisée par des humains (« Créé par des humains »).",
+    "url": "https://www.instagram.com/estherium__/reel/Df-df60BMpj/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "creation",
+    "source": "Instagram (estherium__)"
+  },
+  {
+    "id": 582,
+    "title": "Un graal des maths tombe : un chercheur d'Anthropic revendique avoir résolu l'hypothèse de Riemann avec l'IA Claude",
+    "desc": "Levent Alpöge, mathématicien chez Anthropic, revendique une preuve de l'hypothèse de Riemann avec Claude. Elle n'est pas validée.",
+    "url": "https://www.numerama.com/tech/2380265-un-graal-des-maths-tombe-un-chercheur-danthropic-revendique-avoir-resolu-lhypothese-de-riemann-avec-lia-claude.html",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "etudes",
+    "source": "Numerama"
+  },
+  {
+    "id": 583,
+    "title": "À quelques heures d'écart, deux mathématiciens annoncent la résolution d'un des « problèmes du millénaire » grâce à l'IA",
+    "desc": "Un autre chercheur revendique le même jour une preuve de la même hypothèse. Aucune des deux preuves n'est validée.",
+    "url": "https://www.rfi.fr/fr/science/20261121-%C3%A0-quelques-heures-d-%C3%A9cart-deux-math%C3%A9maticiens-annoncent-la-r%C3%A9solution-d-un-des-probl%C3%A8mes-du-mill%C3%A9naire-gr%C3%A2ce-%C3%A0-l-ia",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "etudes",
+    "source": "RFI"
+  },
+  {
+    "id": 584,
+    "title": "De la difficulté à faire dire non à l'IA",
+    "desc": "Les garde-fous probabilistes peuvent se contourner, refusent aussi à tort des demandes légitimes et ne traitent pas tous les sujets politiques de la même façon.",
+    "url": "https://danslesalgorithmes.net/2026/11/12/de-la-difficulte-a-faire-dire-non-a-lia/",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "Dans les algorithmes (Hubert Guillaud)"
+  },
+  {
+    "id": 585,
+    "title": "Intelligence artificielle : l'ultime invention humaine ? | ARTE",
+    "desc": "Documentaire centré sur les risques : alertes de Geoffrey Hinton, tests de chantage simulés, cas de suicides liés à des conversations avec des chatbots, appel à une régulation.",
+    "url": "https://www.youtube.com/watch?v=U13RJUCAcxI",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "YouTube (ARTE)"
+  },
+  {
+    "id": 586,
+    "title": "IA, l'enquête : à l'aube d'une nouvelle ère",
+    "desc": "Série du podcast Sismique consacrée à l'intelligence artificielle, en 10 épisodes.",
+    "url": "https://www.sismique.fr/episodes/serie-ia-1-a-laube-dune-nouvelle-ere",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "Sismique"
+  },
+  {
+    "id": 587,
+    "title": "Images en IA ou la confiance selon Barthes",
+    "desc": "Anne Alombert explique à partir de Barthes que le risque des images générées est de finir par douter de toutes les images.",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/images-en-ia-ou-la-confiance-selon-barthes-3524670",
+    "date": "2026-11-21",
+    "letter": 55,
+    "cat": "philosophie",
+    "source": "France Culture (Le Fil philo)"
   }
 ]
