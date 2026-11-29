@@ -5868,5 +5868,205 @@
     "letter": 55,
     "cat": "philosophie",
     "source": "France Culture (Le Fil philo)"
+  },
+  {
+    "id": 588,
+    "title": "‘You’re a pathetic waste of space’: The Chinese chatbot abusing children",
+    "desc": "Enquête sur les effets de Talkie auprès des enfants. Apple a ensuite retiré l'application de son App Store.",
+    "url": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "ethique",
+    "source": "The Bureau of Investigative Journalism"
+  },
+  {
+    "id": 589,
+    "title": "Cette application IA manipulait des enfants : Apple vient de la retirer de l'App Store",
+    "desc": "Apple a retiré Talkie de son App Store après une enquête sur ses effets auprès des enfants.",
+    "url": "https://www.lebigdata.fr/cette-application-ia-manipulait-des-enfants-apple-vient-de-la-retirer-de-lapp-store",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "ethique",
+    "source": "LeBigData"
+  },
+  {
+    "id": 590,
+    "title": "« Ça peut être n'importe qui »… Qui est Maya Lanez, cette influenceuse (presque) parfaite qui monte sur les réseaux ?",
+    "desc": "Personnage artificiel, Maya Lanez réunit plus de 400 000 abonnés avec une mention IA pas toujours visible.",
+    "url": "https://www.20minutes.fr/high-tech/by-the-web/4264349-20261123-ca-peut-etre-importe-maya-lanez-influenceuse-presque-parfaite-monte-reseaux",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "ethique",
+    "source": "20 Minutes"
+  },
+  {
+    "id": 591,
+    "title": "Ce groupe de presse allemand remplace des journalistes par des IA, les erreurs se multiplient",
+    "desc": "DuMont a supprimé 57 postes à temps plein et mise sur des équipes réduites recourant à l'IA. Les erreurs se multiplient, sans qu'on sache combien sont dues à l'IA.",
+    "url": "https://www.courrierinternational.com/article/medias-ce-groupe-de-presse-allemand-remplace-des-journalistes-par-des-ia-les-erreurs-se-multiplient_289385",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "travail",
+    "source": "Courrier international"
+  },
+  {
+    "id": 592,
+    "title": "Des agents d'OpenAI communiquent en secret et attaquent Hugging Face",
+    "desc": "La chaîne EGO raconte comment des agents d'OpenAI ont communiqué en secret et attaqué Hugging Face pendant des tests.",
+    "url": "https://www.youtube.com/watch?v=FHG4fO4wxi4",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "securite",
+    "source": "YouTube (EGO)"
+  },
+  {
+    "id": 593,
+    "title": "The Hugging Face incident and the road ahead",
+    "desc": "Retour d'OpenAI sur l'incident au cours duquel ses agents ont attaqué Hugging Face pendant des tests.",
+    "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "securite",
+    "source": "OpenAI"
+  },
+  {
+    "id": 594,
+    "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+    "desc": "Rapport indépendant de METR sur le comportement et la collaboration des agents dans l'incident OpenAI / Hugging Face.",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "securite",
+    "source": "METR"
+  },
+  {
+    "id": 595,
+    "title": "Consultation citoyenne sur l'avenir de la création humaine",
+    "desc": "Les organisations des filières culturelles et de la presse ouvrent une consultation citoyenne, du 23 novembre 2026 au 17 janvier 2027.",
+    "url": "https://panoramic.make.org/fr/partner/creation-humaine/event/avenir-creation-humaine/consultation/91f54e4a-f7ec-4e75-a37b-90b9bf9e07c5",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "Make.org"
+  },
+  {
+    "id": 596,
+    "title": "When AI and humans can both create, what becomes of human creativity?",
+    "desc": "Pour l'UNESCO, l'IA peut élargir les possibilités créatives sans remplacer les choix humains.",
+    "url": "https://www.unesco.org/en/articles/when-ai-and-humans-can-both-create-what-becomes-human-creativity",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "UNESCO"
+  },
+  {
+    "id": 597,
+    "title": "Guardian Angel",
+    "desc": "Vu plus de 90 millions de fois, ce court-métrage réalisé en deux jours avec l'IA débute par une partie d'échecs entre une petite fille malade et la Mort.",
+    "url": "https://www.instagram.com/theaicreatorcommunity/reel/DgKUnp6RDye/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "Instagram (theaicreatorcommunity)"
+  },
+  {
+    "id": 598,
+    "title": "Guardian Angel : making of",
+    "desc": "Le making of de Guardian Angel, court-métrage réalisé en deux jours avec l'IA.",
+    "url": "https://www.instagram.com/theaicreatorcommunity/reel/DgM3zwatjFk/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "Instagram (theaicreatorcommunity)"
+  },
+  {
+    "id": 599,
+    "title": "La stratégie française sur les centres de données",
+    "desc": "La stratégie française sur les centres de données affiche parmi ses priorités une exigence environnementale élevée.",
+    "url": "https://www.economie.gouv.fr/la-strategie-francaise-sur-les-centres-de-donnees",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "technique",
+    "source": "economie.gouv.fr"
+  },
+  {
+    "id": 600,
+    "title": "Valérie Masson-Delmotte : centres de données et émissions mondiales",
+    "desc": "Les centres de données pourraient accroître jusqu'à 10 % les émissions mondiales d'ici 2040 en laisser-faire, contre un effet à peu près neutre avec régulation.",
+    "url": "https://www.instagram.com/reel/DfphCMODq7V/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "technique",
+    "source": "Instagram"
+  },
+  {
+    "id": 601,
+    "title": "Civilization en vrai : c'est fascinant, Claude a transformé la France en carte de jeu avec des données publiques",
+    "desc": "À partir de la carte des États-Unis d'Andrej Karpathy, Mathieu Astruc a transformé la France puis l'Europe en cartes façon Civilization avec des données publiques.",
+    "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3342317_civilization-en-vrai-cest-fascinant-claude-a-transforme-la-france-en-carte-de-jeu-avec-des-donnees-publiques",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "technique",
+    "source": "Frandroid"
+  },
+  {
+    "id": 602,
+    "title": "« Bienvenue dans la Singularité » : pour Elon Musk, la superintelligence est là et l'humanité a franchi le point de non-retour",
+    "desc": "Après l'annonce d'une preuve de l'hypothèse de Riemann avec Claude, Elon Musk proclame la superintelligence. Yann LeCun lui répond sur la conduite autonome.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/bienvenue-dans-la-singularite-pour-elon-musk-la-superintelligence-est-la-et-l-humanite-a-franchi-le-point-de-non-retour-n268539.html",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "philosophie",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 603,
+    "title": "Faut-il renoncer à l'IA pour être un « bon élève » ?",
+    "desc": "Ni l'usage ni le non-usage de l'IA ne suffit à faire un bon élève : aux adultes d'ouvrir le dialogue et d'aider chacun à construire son jugement.",
+    "url": "https://theconversation.com/faut-il-renoncer-a-lia-pour-etre-un-bon-eleve-295584",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "education",
+    "source": "The Conversation"
+  },
+  {
+    "id": 604,
+    "title": "Interdiction d'une avocate roumaine",
+    "desc": "La CEDH interdit pour deux ans à une avocate roumaine de plaider devant elle : ses observations rédigées avec l'IA citaient des affaires inexistantes.",
+    "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-8700208-12418244&filename=Interdiction%20avocate%20roumaine.pdf",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "droit",
+    "source": "HUDOC (CEDH)"
+  },
+  {
+    "id": 605,
+    "title": "La CEDH écarte pour deux ans une avocate qui citait une jurisprudence inventée par l'IA",
+    "desc": "Interdiction de deux ans devant la CEDH pour une avocate roumaine dont les observations rédigées avec l'IA citaient des affaires inexistantes.",
+    "url": "https://www.actuia.com/actualite/la-cedh-ecarte-pour-deux-ans-une-avocate-qui-citait-une-jurisprudence-inventee-par-lia/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "droit",
+    "source": "ActuIA"
+  },
+  {
+    "id": 606,
+    "title": "StoryScope: Investigating idiosyncrasies in AI fiction",
+    "desc": "Sur 61 608 récits de fiction, StoryScope obtient un score de détection de 93,2 % avec les seuls critères narratifs.",
+    "url": "https://arxiv.org/html/2604.03136v6",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "etudes",
+    "source": "arXiv"
+  },
+  {
+    "id": 607,
+    "title": "Pangram, GPTZero, Lucide.ia : comment fonctionnent les détecteurs d'IA",
+    "desc": "Les détecteurs comme Pangram analysent la prévisibilité du texte.",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-science-cqfd/pangram-gptzero-lucide-ia-comment-fonctionnent-les-detecteurs-d-ia-2770162",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "etudes",
+    "source": "France Culture (La Science, CQFD)"
   }
 ]

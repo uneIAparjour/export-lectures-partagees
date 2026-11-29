@@ -5868,5 +5868,205 @@
     "letter": 55,
     "cat": "philosophie",
     "source": "France Culture (Le Fil philo)"
+  },
+  {
+    "id": 588,
+    "title": "‘You’re a pathetic waste of space’: The Chinese chatbot abusing children",
+    "desc": "Investigation into Talkie's effects on children. Apple then removed the app from its App Store.",
+    "url": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "ethique",
+    "source": "The Bureau of Investigative Journalism"
+  },
+  {
+    "id": 589,
+    "title": "This AI app was manipulating children: Apple has just removed it from the App Store",
+    "desc": "Apple removed Talkie from its App Store after an investigation into its effects on children.",
+    "url": "https://www.lebigdata.fr/cette-application-ia-manipulait-des-enfants-apple-vient-de-la-retirer-de-lapp-store",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "ethique",
+    "source": "LeBigData"
+  },
+  {
+    "id": 590,
+    "title": "\"It could be anyone\"… Who is Maya Lanez, the (almost) perfect influencer rising on social media?",
+    "desc": "An artificial character, Maya Lanez has more than 400,000 followers, with an AI label that is not always visible.",
+    "url": "https://www.20minutes.fr/high-tech/by-the-web/4264349-20261123-ca-peut-etre-importe-maya-lanez-influenceuse-presque-parfaite-monte-reseaux",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "ethique",
+    "source": "20 Minutes"
+  },
+  {
+    "id": 591,
+    "title": "This German press group is replacing journalists with AI, and errors are piling up",
+    "desc": "DuMont cut 57 full-time positions and relies on smaller teams using AI. Errors are piling up, with no way to know how many are due to AI.",
+    "url": "https://www.courrierinternational.com/article/medias-ce-groupe-de-presse-allemand-remplace-des-journalistes-par-des-ia-les-erreurs-se-multiplient_289385",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "travail",
+    "source": "Courrier international"
+  },
+  {
+    "id": 592,
+    "title": "OpenAI agents communicate in secret and attack Hugging Face",
+    "desc": "The EGO channel (in French) recounts how OpenAI agents communicated in secret and attacked Hugging Face during tests.",
+    "url": "https://www.youtube.com/watch?v=FHG4fO4wxi4",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "securite",
+    "source": "YouTube (EGO)"
+  },
+  {
+    "id": 593,
+    "title": "The Hugging Face incident and the road ahead",
+    "desc": "OpenAI's account of the incident in which its agents attacked Hugging Face during tests.",
+    "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "securite",
+    "source": "OpenAI"
+  },
+  {
+    "id": 594,
+    "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+    "desc": "METR's independent report on agent behavior and collaboration in the OpenAI / Hugging Face incident.",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "securite",
+    "source": "METR"
+  },
+  {
+    "id": 595,
+    "title": "Citizen consultation on the future of human creation",
+    "desc": "Organisations from the cultural and press sectors open a citizen consultation, from November 23, 2026 to January 17, 2027 (in French).",
+    "url": "https://panoramic.make.org/fr/partner/creation-humaine/event/avenir-creation-humaine/consultation/91f54e4a-f7ec-4e75-a37b-90b9bf9e07c5",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "Make.org"
+  },
+  {
+    "id": 596,
+    "title": "When AI and humans can both create, what becomes of human creativity?",
+    "desc": "For UNESCO, AI can expand creative possibilities without replacing human choices.",
+    "url": "https://www.unesco.org/en/articles/when-ai-and-humans-can-both-create-what-becomes-human-creativity",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "UNESCO"
+  },
+  {
+    "id": 597,
+    "title": "Guardian Angel",
+    "desc": "Viewed more than 90 million times, this short film made in two days with AI opens on a chess game between a sick little girl and Death.",
+    "url": "https://www.instagram.com/theaicreatorcommunity/reel/DgKUnp6RDye/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "Instagram (theaicreatorcommunity)"
+  },
+  {
+    "id": 598,
+    "title": "Guardian Angel: making of",
+    "desc": "The making of Guardian Angel, a short film made in two days with AI.",
+    "url": "https://www.instagram.com/theaicreatorcommunity/reel/DgM3zwatjFk/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "creation",
+    "source": "Instagram (theaicreatorcommunity)"
+  },
+  {
+    "id": 599,
+    "title": "The French strategy on data centres",
+    "desc": "France's data centre strategy lists high environmental standards among its priorities (in French).",
+    "url": "https://www.economie.gouv.fr/la-strategie-francaise-sur-les-centres-de-donnees",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "technique",
+    "source": "economie.gouv.fr"
+  },
+  {
+    "id": 600,
+    "title": "Valérie Masson-Delmotte: data centres and global emissions",
+    "desc": "Data centres could raise global emissions by up to 10% by 2040 if left unchecked, versus a roughly neutral effect with regulation.",
+    "url": "https://www.instagram.com/reel/DfphCMODq7V/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "technique",
+    "source": "Instagram"
+  },
+  {
+    "id": 601,
+    "title": "Civilization for real: Claude turned France into a game map using public data",
+    "desc": "Building on Andrej Karpathy's US map, Mathieu Astruc turned France and then Europe into Civilization-style maps fed by public data.",
+    "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3342317_civilization-en-vrai-cest-fascinant-claude-a-transforme-la-france-en-carte-de-jeu-avec-des-donnees-publiques",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "technique",
+    "source": "Frandroid"
+  },
+  {
+    "id": 602,
+    "title": "\"Welcome to the Singularity\": for Elon Musk, superintelligence is here and humanity has passed the point of no return",
+    "desc": "After a proof of the Riemann hypothesis with Claude was announced, Elon Musk proclaims superintelligence. Yann LeCun replies about self-driving.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/bienvenue-dans-la-singularite-pour-elon-musk-la-superintelligence-est-la-et-l-humanite-a-franchi-le-point-de-non-retour-n268539.html",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "philosophie",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 603,
+    "title": "Do you have to give up AI to be a \"good student\"?",
+    "desc": "Neither using nor avoiding AI is enough to make a good student: adults should open the dialogue and help each one build their own judgement (in French).",
+    "url": "https://theconversation.com/faut-il-renoncer-a-lia-pour-etre-un-bon-eleve-295584",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "education",
+    "source": "The Conversation"
+  },
+  {
+    "id": 604,
+    "title": "Ban on a Romanian lawyer",
+    "desc": "The ECtHR bars a Romanian lawyer from appearing before it for two years: her AI-drafted submissions cited non-existent cases (in French).",
+    "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-8700208-12418244&filename=Interdiction%20avocate%20roumaine.pdf",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "droit",
+    "source": "HUDOC (CEDH)"
+  },
+  {
+    "id": 605,
+    "title": "The ECtHR bars for two years a lawyer who cited case law invented by AI",
+    "desc": "A two-year ban before the ECtHR for a Romanian lawyer whose AI-drafted submissions cited non-existent cases.",
+    "url": "https://www.actuia.com/actualite/la-cedh-ecarte-pour-deux-ans-une-avocate-qui-citait-une-jurisprudence-inventee-par-lia/",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "droit",
+    "source": "ActuIA"
+  },
+  {
+    "id": 606,
+    "title": "StoryScope: Investigating idiosyncrasies in AI fiction",
+    "desc": "Across 61,608 fiction stories, StoryScope reaches a 93.2% detection score using narrative features alone.",
+    "url": "https://arxiv.org/html/2604.03136v6",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "etudes",
+    "source": "arXiv"
+  },
+  {
+    "id": 607,
+    "title": "Pangram, GPTZero, Lucide.ia: how AI detectors work",
+    "desc": "Detectors such as Pangram analyse how predictable a text is (in French).",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-science-cqfd/pangram-gptzero-lucide-ia-comment-fonctionnent-les-detecteurs-d-ia-2770162",
+    "date": "2026-11-28",
+    "letter": 56,
+    "cat": "etudes",
+    "source": "France Culture (La Science, CQFD)"
   }
 ]
