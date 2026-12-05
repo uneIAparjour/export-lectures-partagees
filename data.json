@@ -6068,5 +6068,245 @@
     "letter": 56,
     "cat": "etudes",
     "source": "France Culture (La Science, CQFD)"
+  },
+  {
+    "id": 608,
+    "title": "Métiers exposés à l'IA générative",
+    "desc": "Les métiers les plus exposés traitent de l'information sur écran ; plus de six salariés sur dix y sont des femmes.",
+    "url": "https://heclift.github.io/website/pubs/metiers-exposes/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "travail",
+    "source": "HEC Paris LIFT"
+  },
+  {
+    "id": 609,
+    "title": "IA dans les trois fonctions publiques : l'accord-cadre abandonné",
+    "desc": "Faute de signataires majoritaires, l'accord-cadre sur l'IA échoue ; la concertation se limite aux agents de l'État.",
+    "url": "https://www.banquedesterritoires.fr/ia-dans-les-trois-fonctions-publiques-faute-de-majorite-laccord-cadre-abandonne",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "travail",
+    "source": "Banque des Territoires"
+  },
+  {
+    "id": 610,
+    "title": "L'usage de l'IA générative en France début 2026",
+    "desc": "49 % des 15 ans et plus ont utilisé l'IA générative début 2026, contre 34 % un an plus tôt.",
+    "url": "https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "etudes",
+    "source": "Insee"
+  },
+  {
+    "id": 611,
+    "title": "IA : l'école française peine à préparer les élèves aux défis de demain",
+    "desc": "EdTech Actu relaie l'étude GoStudent : 36 % des enseignants français formés à l'IA, contre 74 % en Espagne.",
+    "url": "https://edtechactu.com/evaluation/ia-lecole-francaise-peine-a-preparer-les-eleves-aux-defis-de-demain-revele-une-etude/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "etudes",
+    "source": "EdTech Actu"
+  },
+  {
+    "id": 612,
+    "title": "Statistiques et résultats de l'étude GoStudent sur l'éducation du futur",
+    "desc": "Étude GoStudent : 36 % des enseignants français ont suivi une formation à l'IA, contre 74 % en Espagne.",
+    "url": "https://www.gostudent.org/fr-fr/blog/statistiques-et-resultats-etude-gostudent-sur-education-du-futur",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "etudes",
+    "source": "GoStudent"
+  },
+  {
+    "id": 613,
+    "title": "Face à une nouvelle menace, les géants de la tech appellent à renforcer d'urgence la sécurité",
+    "desc": "Les agences américaines alertent sur des découvertes pouvant affecter le chiffrement ; huit géants de la tech appellent au post-quantique.",
+    "url": "https://siecledigital.fr/2026/12/03/face-a-une-nouvelle-menace-les-geants-de-la-tech-appellent-a-renforcer-durgence-la-securite-des-systemes-informatiques/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 614,
+    "title": "Alerte relayée par Anthropic et OpenAI : des cryptographes déduisent ce que l'IA aurait cassé",
+    "desc": "Le cryptographe Filippo Valsorda y voit des courbes elliptiques en cause : une interprétation, non une confirmation.",
+    "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Numerama"
+  },
+  {
+    "id": 615,
+    "title": "Tout comprendre à la slopaganda, mot de l'année 2026 pour Oxford",
+    "desc": "France Culture explique le sens de « slopaganda », mot de l'année d'Oxford.",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/tout-comprendre-a-la-slopaganda-le-mot-de-l-annee-2026-pour-oxford-1830068",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "France Culture"
+  },
+  {
+    "id": 616,
+    "title": "Slopaganda, mot de l'année d'Oxford University Press",
+    "desc": "Next résume l'annonce d'Oxford University Press sur le mot de l'année 2026.",
+    "url": "https://next.ink/brief-article/slopaganda-mot-de-lannee-pour-oxford-university-press/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Next"
+  },
+  {
+    "id": 617,
+    "title": "Slopaganda : le mot de l'année d'Oxford",
+    "desc": "Slash résume le choix de « slopaganda » comme mot de l'année d'Oxford.",
+    "url": "https://www.instagram.com/p/Dgez_zXF9DB/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Instagram (Slash)"
+  },
+  {
+    "id": 618,
+    "title": "« Grogneur », l'ours en peluche généré par IA",
+    "desc": "Quotidien rattache à la slopaganda « Grogneur », un ours généré par IA qui insulte des politiques avant la présidentielle.",
+    "url": "https://www.facebook.com/reel/4157337904561733",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Facebook (Quotidien)"
+  },
+  {
+    "id": 619,
+    "title": "Anthropic met en pause la sortie de ses modèles avancés",
+    "desc": "Anthropic met en pause la sortie générale de ses nouveaux modèles et retarde d'au moins six semaines l'entraînement du prochain.",
+    "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "technique",
+    "source": "CNN"
+  },
+  {
+    "id": 620,
+    "title": "OpenAI et Anthropic réclament des garde-fous pour la superintelligence",
+    "desc": "Sam Altman et Dario Amodei réclament des garde-fous communs pour encadrer la superintelligence.",
+    "url": "https://www.generation-nt.com/actualites/openai-limiter-ia-superintelligence-anthropic-2085379",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "technique",
+    "source": "Génération NT"
+  },
+  {
+    "id": 621,
+    "title": "OpenAI souhaite ralentir la progression vers la superintelligence artificielle",
+    "desc": "La question de savoir qui pourrait contraindre les acteurs à suspendre leurs travaux reste floue.",
+    "url": "https://larevuetech.fr/openai-souhaite-ralentir-la-progression-vers-la-superintelligence-artificielle/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "technique",
+    "source": "La Revue Tech"
+  },
+  {
+    "id": 622,
+    "title": "Face à la domination américaine et chinoise, l'Europe mise sur une alliance de huit géants industriels",
+    "desc": "Macron annonce une alliance de huit groupes industriels européens, dont Airbus, Mistral AI et SAP.",
+    "url": "https://siecledigital.fr/2026/12/03/face-a-la-domination-americaine-et-chinoise-dans-lia-leurope-mise-sur-une-alliance-de-huit-geants-industriels/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "geopolitique",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 623,
+    "title": "Diplomatie francophone de l'IA au service de la diversité des langues et des cultures",
+    "desc": "Une tribune plaide pour porter la diversité des langues et des cultures dans la gouvernance mondiale de l'IA.",
+    "url": "https://www.ledevoir.com/opinion/idees/1028474/diplomatie-francophone-ia-service-diversite-langues-cultures",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "geopolitique",
+    "source": "Le Devoir"
+  },
+  {
+    "id": 624,
+    "title": "Grandir à l'ère de l'IA : quelles perspectives pour notre projet éducatif",
+    "desc": "18 propositions pour réinvestir la relation éducative, dont 100 % des enseignants formés d'ici 2029 et du temps chaque semaine.",
+    "url": "https://verslehaut.org/grandir-a-lere-de-lia-quelles-perspectives-pour-notre-projet-educatif/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "education",
+    "source": "VersLeHaut"
+  },
+  {
+    "id": 625,
+    "title": "Une intelligence artificielle créée par Joseph et Adam, collégiens à Libourne",
+    "desc": "Deux collégiens de Libourne ont créé Collégi'Hein, une application IA d'aide aux devoirs qui évite la triche.",
+    "url": "https://www.radiofrance.fr/ici/podcasts/ici-gironde-ca-marche-avec-isabelle-wagner/une-intelligence-artificielle-creee-par-joseph-et-adam-collegiens-a-libourne-8739824",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "education",
+    "source": "ICI Gironde"
+  },
+  {
+    "id": 626,
+    "title": "À 12 ans, deux collégiens créent Collégi'Hein, une IA pour faire ses devoirs sans tricher",
+    "desc": "Deux collégiens de Libourne créent Collégi'Hein, une IA d'aide aux devoirs qui évite la triche.",
+    "url": "https://www.sudouest.fr/gironde/libourne/gironde-a-12-ans-deux-collegiens-creent-collegi-hein-une-ia-pour-faire-ses-devoirs-sans-tricher-31658690.php",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "education",
+    "source": "Sud Ouest"
+  },
+  {
+    "id": 627,
+    "title": "Emma, avatar IA de NuanceLam en visio",
+    "desc": "Emma, avatar IA de NuanceLam, tient une visio réaliste ; avec un second personnage, plus d'un million de conversations en deux semaines.",
+    "url": "https://www.facebook.com/reel/29440237772262953",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "ethique",
+    "source": "Facebook (Estherium)"
+  },
+  {
+    "id": 628,
+    "title": "Jouets dotés d'IA : la haute-commissaire à l'Enfance demande leur suspension",
+    "desc": "Sarah El Haïry demande aux plateformes de suspendre la vente des jouets dotés d'IA tant que leur innocuité n'est pas démontrée.",
+    "url": "https://www.facebook.com/reel/3474971736023899",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "ethique",
+    "source": "Facebook (Brut)"
+  },
+  {
+    "id": 629,
+    "title": "IKEA relance son catalogue avec un prompt",
+    "desc": "IKEA Alsulaiman relance son catalogue en une feuille avec un prompt de 992 mots.",
+    "url": "https://creapills.com/ikea-catalogue-prompt-ia-20261202",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "creation",
+    "source": "Creapills"
+  },
+  {
+    "id": 630,
+    "title": "Marché de Noël de Bordeaux : des affiches générées par IA jugées dépersonnalisées",
+    "desc": "Des visiteurs jugent dépersonnalisées les affiches générées par IA du marché de Noël de Bordeaux.",
+    "url": "https://www.instagram.com/reel/Dgft_7yINhI/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "creation",
+    "source": "Instagram (actu.fr)"
+  },
+  {
+    "id": 631,
+    "title": "Bruno Patino chez HugoDécrypte",
+    "desc": "Pour Bruno Patino, il s'agit de savoir encore distinguer ce que produit la machine de ce que produit l'humain.",
+    "url": "https://www.youtube.com/watch?v=Ol4scIWw_V4",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "philosophie",
+    "source": "YouTube (HugoDécrypte)"
   }
 ]

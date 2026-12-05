@@ -6068,5 +6068,245 @@
     "letter": 56,
     "cat": "etudes",
     "source": "France Culture (La Science, CQFD)"
+  },
+  {
+    "id": 608,
+    "title": "Jobs most exposed to generative AI",
+    "desc": "The most exposed jobs process on-screen information; more than six in ten workers in them are women. (in French)",
+    "url": "https://heclift.github.io/website/pubs/metiers-exposes/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "travail",
+    "source": "HEC Paris LIFT"
+  },
+  {
+    "id": 609,
+    "title": "AI in the three public services: framework agreement abandoned",
+    "desc": "Without a majority of signatories, the framework agreement on AI fails; consultation is limited to State agents. (in French)",
+    "url": "https://www.banquedesterritoires.fr/ia-dans-les-trois-fonctions-publiques-faute-de-majorite-laccord-cadre-abandonne",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "travail",
+    "source": "Banque des Territoires"
+  },
+  {
+    "id": 610,
+    "title": "Generative AI use in France in early 2026",
+    "desc": "49% of people aged 15 and over used generative AI in early 2026, versus 34% a year earlier. (in French)",
+    "url": "https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "etudes",
+    "source": "Insee"
+  },
+  {
+    "id": 611,
+    "title": "AI: French schools struggle to prepare pupils for tomorrow's challenges",
+    "desc": "EdTech Actu relays the GoStudent study: 36% of French teachers trained in AI, versus 74% in Spain. (in French)",
+    "url": "https://edtechactu.com/evaluation/ia-lecole-francaise-peine-a-preparer-les-eleves-aux-defis-de-demain-revele-une-etude/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "etudes",
+    "source": "EdTech Actu"
+  },
+  {
+    "id": 612,
+    "title": "GoStudent statistics and results: the study on the future of education",
+    "desc": "GoStudent study: 36% of French teachers have had AI training, versus 74% in Spain. (in French)",
+    "url": "https://www.gostudent.org/fr-fr/blog/statistiques-et-resultats-etude-gostudent-sur-education-du-futur",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "etudes",
+    "source": "GoStudent"
+  },
+  {
+    "id": 613,
+    "title": "Facing a new threat, tech giants call for urgent security reinforcement",
+    "desc": "US agencies warn of findings that could affect some encryption systems; eight tech giants call for a quick move to post-quantum. (in French)",
+    "url": "https://siecledigital.fr/2026/12/03/face-a-une-nouvelle-menace-les-geants-de-la-tech-appellent-a-renforcer-durgence-la-securite-des-systemes-informatiques/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 614,
+    "title": "Alert relayed by Anthropic and OpenAI: cryptographers deduce what AI may have broken",
+    "desc": "Cryptographer Filippo Valsorda sees elliptic curves at stake: an interpretation, not a confirmation. (in French)",
+    "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Numerama"
+  },
+  {
+    "id": 615,
+    "title": "Understanding slopaganda, Oxford's 2026 word of the year",
+    "desc": "France Culture explains the meaning of \"slopaganda\", Oxford's word of the year. (in French)",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/tout-comprendre-a-la-slopaganda-le-mot-de-l-annee-2026-pour-oxford-1830068",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "France Culture"
+  },
+  {
+    "id": 616,
+    "title": "Slopaganda, Oxford University Press word of the year",
+    "desc": "Next summarizes Oxford University Press's announcement of the 2026 word of the year. (in French)",
+    "url": "https://next.ink/brief-article/slopaganda-mot-de-lannee-pour-oxford-university-press/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Next"
+  },
+  {
+    "id": 617,
+    "title": "Slopaganda: Oxford's word of the year",
+    "desc": "Slash summarizes the choice of \"slopaganda\" as Oxford's word of the year. (in French)",
+    "url": "https://www.instagram.com/p/Dgez_zXF9DB/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Instagram (Slash)"
+  },
+  {
+    "id": 618,
+    "title": "\"Grogneur\", the AI-generated teddy bear",
+    "desc": "Quotidien ties \"Grogneur\", an AI-generated teddy bear insulting politicians ahead of the presidential election, to slopaganda. (in French)",
+    "url": "https://www.facebook.com/reel/4157337904561733",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "securite",
+    "source": "Facebook (Quotidien)"
+  },
+  {
+    "id": 619,
+    "title": "Anthropic pauses the release of its advanced models",
+    "desc": "Anthropic pauses the general release of its new models and delays training of the next one by at least six weeks.",
+    "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "technique",
+    "source": "CNN"
+  },
+  {
+    "id": 620,
+    "title": "OpenAI and Anthropic call for guardrails on superintelligence",
+    "desc": "Sam Altman and Dario Amodei call for shared guardrails to govern superintelligence. (in French)",
+    "url": "https://www.generation-nt.com/actualites/openai-limiter-ia-superintelligence-anthropic-2085379",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "technique",
+    "source": "Génération NT"
+  },
+  {
+    "id": 621,
+    "title": "OpenAI wants to slow progress towards artificial superintelligence",
+    "desc": "The question of who could force players to suspend their work remains unclear. (in French)",
+    "url": "https://larevuetech.fr/openai-souhaite-ralentir-la-progression-vers-la-superintelligence-artificielle/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "technique",
+    "source": "La Revue Tech"
+  },
+  {
+    "id": 622,
+    "title": "Facing US and Chinese dominance in AI, Europe bets on an alliance of eight industrial giants",
+    "desc": "Macron announces an alliance of eight European industrial groups, including Airbus, Mistral AI and SAP. (in French)",
+    "url": "https://siecledigital.fr/2026/12/03/face-a-la-domination-americaine-et-chinoise-dans-lia-leurope-mise-sur-une-alliance-de-huit-geants-industriels/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "geopolitique",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 623,
+    "title": "Francophone AI diplomacy in the service of linguistic and cultural diversity",
+    "desc": "An op-ed argues for bringing linguistic and cultural diversity into global AI governance. (in French)",
+    "url": "https://www.ledevoir.com/opinion/idees/1028474/diplomatie-francophone-ia-service-diversite-langues-cultures",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "geopolitique",
+    "source": "Le Devoir"
+  },
+  {
+    "id": 624,
+    "title": "Growing up in the age of AI: what outlook for our educational project",
+    "desc": "18 proposals to reinvest in the educational relationship, including 100% of teachers trained by 2029 and weekly time to exchange. (in French)",
+    "url": "https://verslehaut.org/grandir-a-lere-de-lia-quelles-perspectives-pour-notre-projet-educatif/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "education",
+    "source": "VersLeHaut"
+  },
+  {
+    "id": 625,
+    "title": "An AI created by Joseph and Adam, middle schoolers in Libourne",
+    "desc": "Two middle schoolers in Libourne created Collégi'Hein, an AI homework-help app that avoids cheating. (in French)",
+    "url": "https://www.radiofrance.fr/ici/podcasts/ici-gironde-ca-marche-avec-isabelle-wagner/une-intelligence-artificielle-creee-par-joseph-et-adam-collegiens-a-libourne-8739824",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "education",
+    "source": "ICI Gironde"
+  },
+  {
+    "id": 626,
+    "title": "At 12, two middle schoolers create Collégi'Hein, an AI to do homework without cheating",
+    "desc": "Two middle schoolers in Libourne create Collégi'Hein, an AI homework helper that avoids cheating. (in French)",
+    "url": "https://www.sudouest.fr/gironde/libourne/gironde-a-12-ans-deux-collegiens-creent-collegi-hein-une-ia-pour-faire-ses-devoirs-sans-tricher-31658690.php",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "education",
+    "source": "Sud Ouest"
+  },
+  {
+    "id": 627,
+    "title": "Emma, NuanceLam's AI avatar on video calls",
+    "desc": "Emma, an AI avatar by NuanceLam, holds realistic video calls; with a second character, over a million conversations in two weeks. (in French)",
+    "url": "https://www.facebook.com/reel/29440237772262953",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "ethique",
+    "source": "Facebook (Estherium)"
+  },
+  {
+    "id": 628,
+    "title": "AI toys: the High Commissioner for Children asks for their suspension",
+    "desc": "Sarah El Haïry asks platforms to suspend sales of AI toys until their safety is shown. (in French)",
+    "url": "https://www.facebook.com/reel/3474971736023899",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "ethique",
+    "source": "Facebook (Brut)"
+  },
+  {
+    "id": 629,
+    "title": "IKEA relaunches its catalogue with a prompt",
+    "desc": "IKEA Alsulaiman relaunches its catalogue as a single sheet with a 992-word prompt. (in French)",
+    "url": "https://creapills.com/ikea-catalogue-prompt-ia-20261202",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "creation",
+    "source": "Creapills"
+  },
+  {
+    "id": 630,
+    "title": "Bordeaux Christmas market: AI-generated posters judged impersonal",
+    "desc": "Visitors find the AI-generated posters of the Bordeaux Christmas market impersonal. (in French)",
+    "url": "https://www.instagram.com/reel/Dgft_7yINhI/",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "creation",
+    "source": "Instagram (actu.fr)"
+  },
+  {
+    "id": 631,
+    "title": "Bruno Patino on HugoDécrypte",
+    "desc": "For Bruno Patino, the issue is still being able to tell what the machine produces from what humans produce. (in French)",
+    "url": "https://www.youtube.com/watch?v=Ol4scIWw_V4",
+    "date": "2026-12-05",
+    "letter": 57,
+    "cat": "philosophie",
+    "source": "YouTube (HugoDécrypte)"
   }
 ]
