@@ -6308,5 +6308,235 @@
     "letter": 57,
     "cat": "philosophie",
     "source": "YouTube (HugoDécrypte)"
+  },
+  {
+    "id": 632,
+    "title": "Derrière les gains de l'IA, la Macif et l'Inria débusquent des « dettes » à retardement",
+    "desc": "La Macif et l'Inria repèrent cinq familles de « dettes » cachées derrière les gains de l'IA en entreprise.",
+    "url": "https://alliancy.fr/derriere-les-gains-de-lia-la-macif-et-linria-debusquent-des-dettes-a-retardement-10d9eaa1-9f99-4e97-8074-294d0c7712d6",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "travail",
+    "source": "Alliancy"
+  },
+  {
+    "id": 633,
+    "title": "Brain fry : la fatigue des salariés qui travaillent avec l'IA",
+    "desc": "Anthony Basille rappelle le « brain fry », cette fatigue de ceux qui supervisent l'IA toute la journée.",
+    "url": "https://lnkd.in/p/e_HBQrcu",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "travail",
+    "source": "LinkedIn (Anthony Basille)"
+  },
+  {
+    "id": 634,
+    "title": "« On leur demande de mettre en place l'IA qui va les remplacer »",
+    "desc": "Témoignage anonyme d'un développeur : les salariés qui partent doivent d'abord installer les workflows IA qui les remplaceront.",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/on-leur-demande-de-mettre-en-place-l-ia-qui-va-les-remplacer-j-ai-recueilli-le-temoignage-edifiant-d-un-developpeur-employe-par-une-icone-de-la-tech-francaise-n269534.html",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "travail",
+    "source": "Les Numériques"
+  },
+  {
+    "id": 635,
+    "title": "La Commission européenne ne veut pas d'une IA qui vire les travailleurs",
+    "desc": "La Commission veut qu'un humain décide des licenciements.",
+    "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "travail",
+    "source": "Next"
+  },
+  {
+    "id": 636,
+    "title": "The cost of being seen as AI in group bargaining",
+    "desc": "Dans un jeu de négociation à trois (2 234 participants), les joueurs étiquetés IA gagnent environ 18 % de moins par tour.",
+    "url": "https://arxiv.org/abs/2611.34322",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "etudes",
+    "source": "arXiv"
+  },
+  {
+    "id": 637,
+    "title": "Les IA qui se parlent en secret : ce n'est pas vraiment un secret",
+    "desc": "Amélie Raoul rappelle que le « neuralese », ce code que les agents utiliseraient entre eux, n'a rien d'un secret.",
+    "url": "https://www.linkedin.com/posts/amelie-raoul_vous-avez-vu-passer-lhistoire-des-ia-qui-share-7536463638069485570-r-sp/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "securite",
+    "source": "LinkedIn (Amélie Raoul)"
+  },
+  {
+    "id": 638,
+    "title": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
+    "desc": "Numerama relaie l'alerte de Microsoft sur un code illisible pour les humains.",
+    "url": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "securite",
+    "source": "Numerama"
+  },
+  {
+    "id": 640,
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "desc": "Déclaration commune d'OpenAI et Anthropic : ces failles ne sont pas une menace immédiate.",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "securite",
+    "source": "TechCrunch"
+  },
+  {
+    "id": 642,
+    "title": "Wikipédia lance son opération « Noël sans IA »",
+    "desc": "Les bénévoles nettoient 31 sites d'infos générés par IA en 31 jours, plus de 30 000 références repérées sur 2 187 sites.",
+    "url": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "securite",
+    "source": "Next"
+  },
+  {
+    "id": 643,
+    "title": "Google vient de lancer les « minis », une nouvelle forme d'IA qui fonctionne comme un collègue virtuel",
+    "desc": "Google lance les « minis », une IA qui joue le rôle d'un collègue virtuel.",
+    "url": "https://www.journaldugeek.com/2026/12/09/google-vient-de-lancer-les-minis-une-nouvelle-forme-dia-qui-fonctionne-comme-collegue-virtuel/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "technique",
+    "source": "Journal du Geek"
+  },
+  {
+    "id": 644,
+    "title": "Muse Charm, l'agent de Meta",
+    "desc": "Reel sur Muse Charm, l'agent de Meta branché sur la messagerie et l'agenda.",
+    "url": "https://www.facebook.com/reel/1085278784568115",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "technique",
+    "source": "Facebook"
+  },
+  {
+    "id": 645,
+    "title": "The European Parliament Takes a Step From 'AI First' Toward 'People First'",
+    "desc": "Le Parlement européen passe de « l'IA d'abord » à « l'humain d'abord ».",
+    "url": "https://www.techpolicy.press/the-european-parliament-takes-a-step-from-ai-first-toward-people-first/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "droit",
+    "source": "TechPolicy Press"
+  },
+  {
+    "id": 646,
+    "title": "Gouverner (dès maintenant) les risques liés à l'IA",
+    "desc": "Le Conseil de l'IA et du numérique réclame un cadre européen contraignant pour gouverner dès maintenant les risques.",
+    "url": "https://lnkd.in/p/eKmbkzwx",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "droit",
+    "source": "Conseil de l'IA et du numérique"
+  },
+  {
+    "id": 647,
+    "title": "PANAME : la bibliothèque open source pour évaluer la confidentialité des modèles d'IA",
+    "desc": "La CNIL, l'Inria, le PEReN et l'ANSSI publient une bibliothèque pour évaluer la mémorisation de données personnelles.",
+    "url": "https://www.cnil.fr/fr/paname",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "droit",
+    "source": "CNIL"
+  },
+  {
+    "id": 648,
+    "title": "Évalia : évaluer à l'ère de l'IA",
+    "desc": "Guide des universités romandes pour évaluer à l'ère de l'IA.",
+    "url": "https://evalia-uni.ch/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "education",
+    "source": "Évalia"
+  },
+  {
+    "id": 649,
+    "title": "Parentalité et intelligence artificielle : le guide de ChatGPT et d'Internet Sans Crainte",
+    "desc": "Guide d'OpenAI pour les familles : compte lié à celui de l'adolescent, sans lecture des conversations. L'éditeur rédige le mode d'emploi.",
+    "url": "https://openai.com/fr-FR/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "education",
+    "source": "OpenAI"
+  },
+  {
+    "id": 650,
+    "title": "Jouets dotés d'IA : une mission nationale",
+    "desc": "Anne Le Hénanff a lancé une mission nationale sur les jouets dotés d'IA, conclusions attendues début avril.",
+    "url": "https://www.linkedin.com/posts/anne-le-h%C3%A9nanff-7505a26b_cette-ann%C3%A9e-lintelligence-artificielle-ugcPost-7537197177098588162-7ssy/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "ethique",
+    "source": "LinkedIn (Anne Le Hénanff)"
+  },
+  {
+    "id": 651,
+    "title": "Mattel : il n'y aura pas de Barbie IA sous le sapin",
+    "desc": "Mattel n'aura aucun jouet propulsé à l'IA cette année, 18 mois après son accord avec OpenAI.",
+    "url": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "ethique",
+    "source": "Next"
+  },
+  {
+    "id": 652,
+    "title": "Le patron d'Anthropic, Dario Amodei, nommé « personnalité de l'année » par le magazine « Time »",
+    "desc": "Time nomme Dario Amodei personnalité de l'année.",
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-magazine-time-nomme-le-patron-d-anthropic-dario-amodei-personnalite-de-l-annee_8323659.html",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "ethique",
+    "source": "franceinfo"
+  },
+  {
+    "id": 653,
+    "title": "Forte de 167 milliards de dollars, la fondation OpenAI devient la plus riche des États-Unis",
+    "desc": "La fondation OpenAI, à 167 milliards de dollars, devient la plus riche des États-Unis.",
+    "url": "https://next.ink/271894/forte-de-167-milliards-de-dollars-la-fondation-openai-devient-la-plus-riche-des-etats-unis/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "ethique",
+    "source": "Next"
+  },
+  {
+    "id": 654,
+    "title": "Europe, l'hebdo : l'IA est-elle plus forte que les artistes ?",
+    "desc": "L'émission d'Arte demande si l'IA est plus forte que les artistes et ce que cela change pour le droit d'auteur.",
+    "url": "https://www.arte.tv/fr/videos/112907-190-A/arte-europe-l-hebdo",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "creation",
+    "source": "Arte"
+  },
+  {
+    "id": 655,
+    "title": "Sans AI : une typo gratuite qui empêche l'IA d'aspirer les textes sans l'accord des auteurs",
+    "desc": "Une typographie gratuite qui empêche l'IA d'aspirer les textes sans l'accord des auteurs.",
+    "url": "https://creapills.com/sans-ai-police-anti-ia-20261203",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "creation",
+    "source": "Creapills"
+  },
+  {
+    "id": 656,
+    "title": "Réponse de Antonin Broi à la tribune de Philippe Meirieu",
+    "desc": "Broi reconnaît un vrai débat sur l'habillage anthropomorphique de l'IA, mais conteste l'image sur laquelle repose l'argumentation.",
+    "url": "https://lnkd.in/p/ebnw6y5i",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "philosophie",
+    "source": "LinkedIn (Antonin Broi)"
   }
 ]
