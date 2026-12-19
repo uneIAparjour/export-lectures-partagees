@@ -6380,7 +6380,7 @@
     "source": "Numerama"
   },
   {
-    "id": 640,
+    "id": 639,
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
     "desc": "Joint statement from OpenAI and Anthropic: these flaws are not an immediate threat.",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -6390,7 +6390,7 @@
     "source": "TechCrunch"
   },
   {
-    "id": 641,
+    "id": 640,
     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
     "date": "2026-12-12",
     "letter": 58,
@@ -6400,7 +6400,7 @@
     "desc": "Anthropic bars the use of Claude to research flaws in widely used encryption, including for verified researchers."
   },
   {
-    "id": 642,
+    "id": 641,
     "title": "Wikipedia launches its \"Christmas without AI\" operation",
     "desc": "Volunteers clean up 31 AI-generated news sites in 31 days, with more than 30,000 references found across 2,187 sites. (in French)",
     "url": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
@@ -6410,7 +6410,7 @@
     "source": "Next"
   },
   {
-    "id": 643,
+    "id": 642,
     "title": "Google has just launched \"minis\", a new form of AI that works like a virtual colleague",
     "desc": "Google launches \"minis\", an AI that plays the role of a virtual colleague. (in French)",
     "url": "https://www.journaldugeek.com/2026/12/09/google-vient-de-lancer-les-minis-une-nouvelle-forme-dia-qui-fonctionne-comme-collegue-virtuel/",
@@ -6420,7 +6420,7 @@
     "source": "Journal du Geek"
   },
   {
-    "id": 644,
+    "id": 643,
     "title": "Muse Charm, Meta's agent",
     "desc": "Reel on Muse Charm, Meta's agent connected to messaging and calendar. (in French)",
     "url": "https://www.facebook.com/reel/1085278784568115",
@@ -6430,7 +6430,7 @@
     "source": "Facebook"
   },
   {
-    "id": 645,
+    "id": 644,
     "title": "The European Parliament Takes a Step From 'AI First' Toward 'People First'",
     "desc": "The European Parliament moves from \"AI first\" to \"people first\".",
     "url": "https://www.techpolicy.press/the-european-parliament-takes-a-step-from-ai-first-toward-people-first/",
@@ -6440,7 +6440,7 @@
     "source": "TechPolicy Press"
   },
   {
-    "id": 646,
+    "id": 645,
     "title": "Governing AI risks (starting now)",
     "desc": "The Council for AI and Digital Affairs calls for a binding European framework to govern risks starting now. (in French)",
     "url": "https://lnkd.in/p/eKmbkzwx",
@@ -6450,7 +6450,7 @@
     "source": "Conseil de l'IA et du numérique"
   },
   {
-    "id": 647,
+    "id": 646,
     "title": "PANAME: the open-source library to assess the privacy of AI models",
     "desc": "CNIL, Inria, PEReN and ANSSI publish a library to assess the memorization of personal data. (in French)",
     "url": "https://www.cnil.fr/fr/paname",
@@ -6460,7 +6460,7 @@
     "source": "CNIL"
   },
   {
-    "id": 648,
+    "id": 647,
     "title": "Évalia: assessing in the age of AI",
     "desc": "Guide from French-speaking Swiss universities for assessment in the age of AI. (in French)",
     "url": "https://evalia-uni.ch/",
@@ -6470,7 +6470,7 @@
     "source": "Évalia"
   },
   {
-    "id": 649,
+    "id": 648,
     "title": "Parenting and artificial intelligence: the guide from ChatGPT and Internet Sans Crainte",
     "desc": "OpenAI guide for families: account linked to the teenager's, without reading conversations. The publisher writes the manual. (in French)",
     "url": "https://openai.com/fr-FR/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/",
@@ -6480,7 +6480,7 @@
     "source": "OpenAI"
   },
   {
-    "id": 650,
+    "id": 649,
     "title": "AI-equipped toys: a national mission",
     "desc": "Anne Le Hénanff has launched a national mission on AI-equipped toys, conclusions expected in early April. (in French)",
     "url": "https://www.linkedin.com/posts/anne-le-h%C3%A9nanff-7505a26b_cette-ann%C3%A9e-lintelligence-artificielle-ugcPost-7537197177098588162-7ssy/",
@@ -6490,7 +6490,7 @@
     "source": "LinkedIn (Anne Le Hénanff)"
   },
   {
-    "id": 651,
+    "id": 650,
     "title": "Mattel: there will be no AI Barbie under the tree",
     "desc": "Mattel will have no AI-powered toy this year, 18 months after its agreement with OpenAI. (in French)",
     "url": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
@@ -6500,7 +6500,7 @@
     "source": "Next"
   },
   {
-    "id": 652,
+    "id": 651,
     "title": "Anthropic's boss, Dario Amodei, named \"Person of the Year\" by Time magazine",
     "desc": "Time names Dario Amodei Person of the Year. (in French)",
     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-magazine-time-nomme-le-patron-d-anthropic-dario-amodei-personnalite-de-l-annee_8323659.html",
@@ -6510,7 +6510,7 @@
     "source": "franceinfo"
   },
   {
-    "id": 653,
+    "id": 652,
     "title": "With $167 billion, the OpenAI foundation becomes the richest in the United States",
     "desc": "The OpenAI foundation, at $167 billion, becomes the richest in the United States. (in French)",
     "url": "https://next.ink/271894/forte-de-167-milliards-de-dollars-la-fondation-openai-devient-la-plus-riche-des-etats-unis/",
@@ -6520,7 +6520,7 @@
     "source": "Next"
   },
   {
-    "id": 654,
+    "id": 653,
     "title": "Europe, l'hebdo: is AI stronger than artists?",
     "desc": "Arte's programme asks whether AI is stronger than artists and what that changes for copyright. (in French)",
     "url": "https://www.arte.tv/fr/videos/112907-190-A/arte-europe-l-hebdo",
@@ -6530,7 +6530,7 @@
     "source": "Arte"
   },
   {
-    "id": 655,
+    "id": 654,
     "title": "Sans AI: a free typeface that stops AI from scraping texts without authors' consent",
     "desc": "A free typeface that stops AI from scraping texts without authors' consent. (in French)",
     "url": "https://creapills.com/sans-ai-police-anti-ia-20261203",
@@ -6540,7 +6540,7 @@
     "source": "Creapills"
   },
   {
-    "id": 656,
+    "id": 655,
     "title": "Antonin Broi's reply to Philippe Meirieu's op-ed",
     "desc": "Broi acknowledges a real debate about the anthropomorphic packaging of AI, but contests the image on which the argument rests. (in French)",
     "url": "https://lnkd.in/p/ebnw6y5i",
@@ -6550,7 +6550,7 @@
     "source": "LinkedIn (Antonin Broi)"
   },
   {
-    "id": 657,
+    "id": 656,
     "title": "Anne Bouverot warns about Europe's dependence on private American players",
     "desc": "Anne Bouverot warns about Europe's dependence on private American players and argues for EFAI, an open lab inspired by CERN, already joined by seven countries. (in French)",
     "url": "https://lnkd.in/p/eCd5h7g8",
@@ -6560,7 +6560,7 @@
     "source": "LinkedIn (Anne Bouverot)"
   },
   {
-    "id": 658,
+    "id": 657,
     "title": "Nos vies numériques, Wednesday 16 December 2026",
     "desc": "France Inter asks what confiding in an AI changes when it comes to loneliness. (in French)",
     "url": "https://www.radiofrance.fr/franceinter/podcasts/nos-vies-numeriques/nos-vies-numeriques-du-mercredi-16-decembre-2026-3576220",
@@ -6570,7 +6570,7 @@
     "source": "France Inter"
   },
   {
-    "id": 659,
+    "id": 658,
     "title": "When chatbots become young people's confidants",
     "desc": "PAUSE links young people's use of chatbots as confidants to more emotional difficulties, relayed by Alexandra Coutlée. (in French)",
     "url": "https://pausetonecran.com/quand-les-chatbots-deviennent-les-confidents-des-jeunes/",
@@ -6580,7 +6580,7 @@
     "source": "PAUSE"
   },
   {
-    "id": 660,
+    "id": 659,
     "title": "Can AI take care of us? Serge Tisseron, Parlons psy, episode 1",
     "desc": "Serge Tisseron criticizes the \"excessive sympathy\" of chatbots. (in French)",
     "url": "https://www.youtube.com/watch?v=cnnYnOX2ewU",
@@ -6590,7 +6590,7 @@
     "source": "YouTube (Parlons psy)"
   },
   {
-    "id": 661,
+    "id": 660,
     "title": "Wandering links: Muse AI, the plush toy that wants to run your life and the world",
     "desc": "Meta's Muse recalls the fox of The Little Prince: attachment becomes a lever of prescription, relayed by Kati Bremme. (in French)",
     "url": "https://www.meta-media.fr/2026/12/12/liens-vagabonds-muse-ai-la-peluche-qui-veut-diriger-votre-vie-et-le-monde.html",
@@ -6600,7 +6600,7 @@
     "source": "Méta-media"
   },
   {
-    "id": 662,
+    "id": 661,
     "title": "The Loiret assessment: 22 tools built with AI",
     "desc": "Sandrine Gérard details the Loiret assessment: 22 tools built with AI, many of which then run without it, but only the wastewater plant assessments are measured. (in French)",
     "url": "https://lnkd.in/p/eUXHmYA7",
@@ -6610,7 +6610,7 @@
     "source": "LinkedIn (Sandrine Gérard)"
   },
   {
-    "id": 663,
+    "id": 662,
     "title": "Artificial intelligence in local territories: overview of use cases",
     "desc": "The IGAS lists AI use cases in local authorities, with time savings of 20% to 50%. (in French)",
     "url": "https://www.igas.gouv.fr/lintelligence-artificielle-dans-les-territoires-panorama-des-cas-dusage",
@@ -6620,7 +6620,7 @@
     "source": "IGAS"
   },
   {
-    "id": 664,
+    "id": 663,
     "title": "\"I don't know how much time we have left\": a Google DeepMind executive resigns and calls for slowing down AI development",
     "desc": "Neel Nanda resigns as head of the team that deciphers Google DeepMind's AIs and calls for slowing down. (in French)",
     "url": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
@@ -6630,7 +6630,7 @@
     "source": "Numerama"
   },
   {
-    "id": 665,
+    "id": 664,
     "title": "After us the flood: governing AI risks starting now",
     "desc": "The Council for AI and Digital Affairs offers a graded reading of risks, separating alarmist threats from operational risks already in place. (in French)",
     "url": "https://www.conseil-ia-numerique.fr/nos-travaux/apres-nous-le-deluge-gouverner-des-maintenant-les-risques-lies-lia",
@@ -6640,7 +6640,7 @@
     "source": "Conseil de l'IA et du numérique"
   },
   {
-    "id": 666,
+    "id": 665,
     "title": "Daniela Amodei (Anthropic) on doom fears and export controls",
     "desc": "Daniela Amodei says fear of a fatal AI is not widespread at Anthropic and supports export controls on China.",
     "url": "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast",
@@ -6650,7 +6650,7 @@
     "source": "The Next Web"
   },
   {
-    "id": 667,
+    "id": 666,
     "title": "Jacques Priol relays Daniela Amodei's interview",
     "desc": "Jacques Priol relays Daniela Amodei's interview, in which Claude writes about 90% of Anthropic's code. (in French)",
     "url": "https://lnkd.in/p/ernDf3R8",
@@ -6660,7 +6660,7 @@
     "source": "LinkedIn (Jacques Priol)"
   },
   {
-    "id": 668,
+    "id": 667,
     "title": "26. A brief history of an agentic memory",
     "desc": "Arthur Sarazin traces two years of an agentic memory connected to Claude: a graph of memories that gives the model not more knowledge, but a history. (in French)",
     "url": "https://www.linkedin.com/pulse/26-br%C3%A8ve-histoire-dune-m%C3%A9moire-agentique-arthur-sarazin-phd-ef2he/",
@@ -6670,7 +6670,7 @@
     "source": "LinkedIn (Arthur Sarazin)"
   },
   {
-    "id": 669,
+    "id": 668,
     "title": "GPT-6.3 Astra guesses iPhone passcodes and reconstructs shredded documents",
     "desc": "GPT-6.3 Astra guesses the passcode of an iPhone filmed from behind and reconstructs shredded documents. (in French)",
     "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
@@ -6680,7 +6680,7 @@
     "source": "Next"
   },
   {
-    "id": 670,
+    "id": 669,
     "title": "GPT-6.3 Astra and the shredded Epstein files",
     "desc": "Numerama reports that a Stanford student used GPT-6.3 Astra to reconstruct 182 shredded documents from the Epstein files, a result he announced and which is not yet confirmed. (in French)",
     "url": "https://www.facebook.com/share/r/1E5XgWS88u/",
@@ -6690,7 +6690,7 @@
     "source": "Numerama"
   },
   {
-    "id": 671,
+    "id": 670,
     "title": "\"LLMorphism\"",
     "desc": "Amélie Raoul presents \"LLMorphism\", the biased belief that the human mind works like an LLM. (in French)",
     "url": "https://lnkd.in/p/eKv-yqrn",
@@ -6700,7 +6700,7 @@
     "source": "LinkedIn (Amélie Raoul)"
   },
   {
-    "id": 672,
+    "id": 671,
     "title": "LLMorphism (Valerio Capraro), arXiv 2605.05419",
     "desc": "Valerio Capraro proposes the term LLMorphism, whose consequences remain hypotheses.",
     "url": "https://arxiv.org/abs/2605.05419",
@@ -6710,7 +6710,7 @@
     "source": "arXiv"
   },
   {
-    "id": 673,
+    "id": 672,
     "title": "AI-free search for pupils is finally possible at Google",
     "desc": "Google agrees to let American schools use its search without generative AI. (in French)",
     "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
@@ -6720,7 +6720,7 @@
     "source": "Next"
   },
   {
-    "id": 674,
+    "id": 673,
     "title": "Google will pay one billion dollars for imposing its artificial intelligence on children",
     "desc": "Google pays $1 billion to settle the FTC complaint over the AI offered to children. (in French)",
     "url": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
@@ -6730,7 +6730,7 @@
     "source": "Siècle Digital"
   },
   {
-    "id": 675,
+    "id": 674,
     "title": "Stanislas Dehaene on AI and learning",
     "desc": "Stanislas Dehaene finds having AI generate one's homework catastrophic, but sees AI as a tutor as a help for learning. (in French)",
     "url": "https://www.instagram.com/share/GlqbJ3kyz",
@@ -6740,7 +6740,7 @@
     "source": "Instagram (Stanislas Dehaene)"
   },
   {
-    "id": 676,
+    "id": 675,
     "title": "Olivier Houdé: intelligent hybridization and the return of oral work",
     "desc": "Olivier Houdé argues for an \"intelligent hybridization\" and the return of oral work. (in French)",
     "url": "https://www.instagram.com/share/FqtzQMUa2",
@@ -6750,7 +6750,7 @@
     "source": "Instagram (Olivier Houdé)"
   },
   {
-    "id": 677,
+    "id": 676,
     "title": "Getty Images: major court victory for AI against copyright",
     "desc": "The English Court of Appeal dismisses Getty Images' appeal against Stability AI: the model's parameters do not contain copies of the photos, and the legality of training remains undecided. (in French)",
     "url": "https://actualitte.com/article/135852/droit-justice/getty-images-victoire-judiciaire-majeure-pour-l-ia-contre-le-droit-d-auteur",
@@ -6760,7 +6760,7 @@
     "source": "ActuaLitté"
   },
   {
-    "id": 678,
+    "id": 677,
     "title": "Report on AI in theses and dissertations of Quebec universities",
     "desc": "At least 68% of French-language master's and doctoral theses filed in 2026 at six Quebec universities bear traces of AI, detected by a tool, out of 50,122 documents. (in French)",
     "url": "https://theses-ia.ca/",
@@ -6770,7 +6770,7 @@
     "source": "TÉLUQ"
   },
   {
-    "id": 679,
+    "id": 678,
     "title": "AI in theses and dissertations of Quebec universities",
     "desc": "Radio-Canada relays the TÉLUQ report on the presence of AI in Quebec theses and dissertations. (in French)",
     "url": "https://ici.radio-canada.ca/article/info/2307685/intelligence-artificielle-ia-universite-quebec-doctorat-maitrise",
@@ -6780,7 +6780,7 @@
     "source": "Radio-Canada"
   },
   {
-    "id": 680,
+    "id": 679,
     "title": "Generative AI used in a majority of Quebec theses, changes the vocabulary",
     "desc": "Next relays the TÉLUQ report on the use of generative AI in Quebec theses. (in French)",
     "url": "https://next.ink/274344/lia-generative-utilisee-dans-une-majorite-de-theses-quebecoises-change-le-vocabulaire/",
@@ -6790,7 +6790,7 @@
     "source": "Next"
   },
   {
-    "id": 681,
+    "id": 680,
     "title": "A large share of university theses and dissertations are now written with AI's help",
     "desc": "Le Devoir relays the TÉLUQ report on the share of theses written with the help of AI. (in French)",
     "url": "https://www.ledevoir.com/actualites/education/1032878/grande-part-memoires-theses-universitaires-sont-desormais-rediges-aide-ia",
@@ -6800,7 +6800,7 @@
     "source": "Le Devoir"
   },
   {
-    "id": 682,
+    "id": 681,
     "title": "Tania Longpré on detecting AI in theses",
     "desc": "Tania Longpré reminds that the Pangram detector can be bypassed. (in French)",
     "url": "https://lnkd.in/p/eMzjPJsi",
@@ -6810,7 +6810,7 @@
     "source": "LinkedIn (Tania Longpré)"
   },
   {
-    "id": 683,
+    "id": 682,
     "title": "AI and our creativity",
     "desc": "Arnaud Vautherin cites a Chinese study in which AI-assisted teaching fosters originality, but students feel less creative day to day. (in French)",
     "url": "https://www.linkedin.com/posts/avautherin_lia-et-notre-cr%C3%A9ativit%C3%A9-ugcPost-7538016539074080768-184t/",
@@ -6820,7 +6820,7 @@
     "source": "LinkedIn (Arnaud Vautherin)"
   },
   {
-    "id": 684,
+    "id": 683,
     "title": "Sylvie Chokron: FOBO and brain engagement",
     "desc": "Sylvie Chokron discusses FOBO and the drop in brain engagement when delegating to ChatGPT. (in French)",
     "url": "https://www.facebook.com/share/v/18kxf7RdYN/",
