@@ -6390,6 +6390,16 @@
     "source": "TechCrunch"
   },
   {
+    "id": 641,
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "date": "2026-12-12",
+    "letter": 58,
+    "cat": "securite",
+    "source": "TechCrunch",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "desc": "Anthropic bars the use of Claude to research flaws in widely used encryption, including for verified researchers."
+  },
+  {
     "id": 642,
     "title": "Wikipedia launches its \"Christmas without AI\" operation",
     "desc": "Volunteers clean up 31 AI-generated news sites in 31 days, with more than 30,000 references found across 2,187 sites. (in French)",
