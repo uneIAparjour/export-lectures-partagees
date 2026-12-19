@@ -6538,5 +6538,285 @@
     "letter": 58,
     "cat": "philosophie",
     "source": "LinkedIn (Antonin Broi)"
+  },
+  {
+    "id": 657,
+    "title": "Anne Bouverot alerte sur la dépendance de l'Europe aux acteurs privés américains",
+    "desc": "Anne Bouverot alerte sur la dépendance de l'Europe aux acteurs privés américains et plaide pour l'EFAI, un laboratoire ouvert inspiré du CERN, déjà rejoint par sept pays.",
+    "url": "https://lnkd.in/p/eCd5h7g8",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "geopolitique",
+    "source": "LinkedIn (Anne Bouverot)"
+  },
+  {
+    "id": 658,
+    "title": "Nos vies numériques du mercredi 16 décembre 2026",
+    "desc": "France Inter s'interroge sur ce que change le fait de se confier à une IA face à la solitude.",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/nos-vies-numeriques/nos-vies-numeriques-du-mercredi-16-decembre-2026-3576220",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "ethique",
+    "source": "France Inter"
+  },
+  {
+    "id": 659,
+    "title": "Quand les chatbots deviennent les confidents des jeunes",
+    "desc": "PAUSE relie le recours aux chatbots comme confidents chez les jeunes à davantage de difficultés émotionnelles, relayé par Alexandra Coutlée.",
+    "url": "https://pausetonecran.com/quand-les-chatbots-deviennent-les-confidents-des-jeunes/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "ethique",
+    "source": "PAUSE"
+  },
+  {
+    "id": 660,
+    "title": "L'IA peut-elle prendre soin de nous ? Serge Tisseron, Parlons psy, épisode 1",
+    "desc": "Serge Tisseron dénonce la « sympathie excessive » des chatbots.",
+    "url": "https://www.youtube.com/watch?v=cnnYnOX2ewU",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "ethique",
+    "source": "YouTube (Parlons psy)"
+  },
+  {
+    "id": 661,
+    "title": "Liens vagabonds : Muse AI, la peluche qui veut diriger votre vie et le monde",
+    "desc": "Muse, de Meta, rappelle le renard du Petit Prince : l'attachement devient un levier de prescription, relayé par Kati Bremme.",
+    "url": "https://www.meta-media.fr/2026/12/12/liens-vagabonds-muse-ai-la-peluche-qui-veut-diriger-votre-vie-et-le-monde.html",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "ethique",
+    "source": "Méta-media"
+  },
+  {
+    "id": 662,
+    "title": "Bilan du Loiret : 22 outils fabriqués avec l'IA",
+    "desc": "Sandrine Gérard détaille le bilan du Loiret : 22 outils fabriqués avec l'IA, dont beaucoup tournent ensuite sans elle, mais seuls les bilans de stations d'épuration sont mesurés.",
+    "url": "https://lnkd.in/p/eUXHmYA7",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "travail",
+    "source": "LinkedIn (Sandrine Gérard)"
+  },
+  {
+    "id": 663,
+    "title": "L'intelligence artificielle dans les territoires : panorama des cas d'usage",
+    "desc": "L'IGAS recense des cas d'usage de l'IA dans les territoires, avec des gains de temps de 20 % à 50 %.",
+    "url": "https://www.igas.gouv.fr/lintelligence-artificielle-dans-les-territoires-panorama-des-cas-dusage",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "travail",
+    "source": "IGAS"
+  },
+  {
+    "id": 664,
+    "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l'IA",
+    "desc": "Neel Nanda démissionne de la tête de l'équipe qui décrypte les IA de Google DeepMind et appelle à ralentir.",
+    "url": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "securite",
+    "source": "Numerama"
+  },
+  {
+    "id": 665,
+    "title": "Après nous le déluge : gouverner dès maintenant les risques liés à l'IA",
+    "desc": "Le Conseil de l'IA et du numérique propose une lecture graduée des risques, qui sépare les menaces alarmistes des risques opérationnels déjà ancrés.",
+    "url": "https://www.conseil-ia-numerique.fr/nos-travaux/apres-nous-le-deluge-gouverner-des-maintenant-les-risques-lies-lia",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "securite",
+    "source": "Conseil de l'IA et du numérique"
+  },
+  {
+    "id": 666,
+    "title": "Daniela Amodei (Anthropic) on doom fears and export controls",
+    "desc": "Daniela Amodei juge la crainte d'une IA fatale peu répandue chez Anthropic et soutient les contrôles à l'exportation vers la Chine.",
+    "url": "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "securite",
+    "source": "The Next Web"
+  },
+  {
+    "id": 667,
+    "title": "Jacques Priol relaie l'interview de Daniela Amodei",
+    "desc": "Jacques Priol relaie l'interview de Daniela Amodei, selon laquelle Claude écrit environ 90 % du code d'Anthropic.",
+    "url": "https://lnkd.in/p/ernDf3R8",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "securite",
+    "source": "LinkedIn (Jacques Priol)"
+  },
+  {
+    "id": 668,
+    "title": "26. Brève histoire d'une mémoire agentique",
+    "desc": "Arthur Sarazin retrace deux ans d'une mémoire agentique branchée sur Claude : un graphe de souvenirs qui n'apporte pas plus de connaissances au modèle, mais une histoire.",
+    "url": "https://www.linkedin.com/pulse/26-br%C3%A8ve-histoire-dune-m%C3%A9moire-agentique-arthur-sarazin-phd-ef2he/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "technique",
+    "source": "LinkedIn (Arthur Sarazin)"
+  },
+  {
+    "id": 669,
+    "title": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
+    "desc": "GPT-6.3 Astra devine le code d'un iPhone filmé de dos et reconstitue des documents déchiquetés.",
+    "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "technique",
+    "source": "Next"
+  },
+  {
+    "id": 670,
+    "title": "GPT-6.3 Astra et les documents déchiquetés des dossiers Epstein",
+    "desc": "Numerama raconte qu'un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer 182 documents déchiquetés des dossiers Epstein, un résultat annoncé par lui et pas encore confirmé.",
+    "url": "https://www.facebook.com/share/r/1E5XgWS88u/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "technique",
+    "source": "Numerama"
+  },
+  {
+    "id": 671,
+    "title": "Le « LLMorphisme »",
+    "desc": "Amélie Raoul présente le « LLMorphisme », la croyance biaisée que l'esprit humain fonctionne comme un LLM.",
+    "url": "https://lnkd.in/p/eKv-yqrn",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "philosophie",
+    "source": "LinkedIn (Amélie Raoul)"
+  },
+  {
+    "id": 672,
+    "title": "LLMorphism (Valerio Capraro), arXiv 2605.05419",
+    "desc": "Valerio Capraro propose le terme LLMorphisme, dont les conséquences restent des hypothèses.",
+    "url": "https://arxiv.org/abs/2605.05419",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "philosophie",
+    "source": "arXiv"
+  },
+  {
+    "id": 673,
+    "title": "La recherche sans IA pour les élèves, c'est finalement possible chez Google",
+    "desc": "Google accepte de laisser les écoles américaines utiliser sa recherche sans IA générative.",
+    "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "education",
+    "source": "Next"
+  },
+  {
+    "id": 674,
+    "title": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
+    "desc": "Google paie 1 milliard de dollars pour régler la plainte de la FTC sur l'IA proposée aux enfants.",
+    "url": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "education",
+    "source": "Siècle Digital"
+  },
+  {
+    "id": 675,
+    "title": "Stanislas Dehaene sur l'IA et l'apprentissage",
+    "desc": "Stanislas Dehaene juge catastrophique de faire générer ses devoirs par l'IA, mais voit dans l'IA tutrice une aide pour apprendre.",
+    "url": "https://www.instagram.com/share/GlqbJ3kyz",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "education",
+    "source": "Instagram (Stanislas Dehaene)"
+  },
+  {
+    "id": 676,
+    "title": "Olivier Houdé : hybridation intelligente et retour de l'oral",
+    "desc": "Olivier Houdé plaide pour une « hybridation intelligente » et le retour de l'oral.",
+    "url": "https://www.instagram.com/share/FqtzQMUa2",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "education",
+    "source": "Instagram (Olivier Houdé)"
+  },
+  {
+    "id": 677,
+    "title": "Getty Images : victoire judiciaire majeure pour l'IA contre le droit d'auteur",
+    "desc": "La cour d'appel d'Angleterre rejette le recours de Getty Images contre Stability AI : les paramètres du modèle ne contiennent pas de copies des photos, et la légalité de l'entraînement reste non tranchée.",
+    "url": "https://actualitte.com/article/135852/droit-justice/getty-images-victoire-judiciaire-majeure-pour-l-ia-contre-le-droit-d-auteur",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "droit",
+    "source": "ActuaLitté"
+  },
+  {
+    "id": 678,
+    "title": "Rapport sur l'IA dans les mémoires et thèses des universités québécoises",
+    "desc": "Au moins 68 % des mémoires et thèses en français déposés en 2026 dans six universités québécoises portent la trace de l'IA, repérée par un outil de détection, sur 50 122 documents.",
+    "url": "https://theses-ia.ca/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "TÉLUQ"
+  },
+  {
+    "id": 679,
+    "title": "L'IA dans les mémoires et thèses des universités québécoises",
+    "desc": "Radio-Canada relaie le rapport TÉLUQ sur la présence de l'IA dans les thèses et mémoires québécois.",
+    "url": "https://ici.radio-canada.ca/article/info/2307685/intelligence-artificielle-ia-universite-quebec-doctorat-maitrise",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "Radio-Canada"
+  },
+  {
+    "id": 680,
+    "title": "L'IA générative utilisée dans une majorité de thèses québécoises, change le vocabulaire",
+    "desc": "Next relaie le rapport TÉLUQ sur l'usage de l'IA générative dans les thèses québécoises.",
+    "url": "https://next.ink/274344/lia-generative-utilisee-dans-une-majorite-de-theses-quebecoises-change-le-vocabulaire/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "Next"
+  },
+  {
+    "id": 681,
+    "title": "Grande part des mémoires et thèses universitaires désormais rédigés avec l'aide de l'IA",
+    "desc": "Le Devoir relaie le rapport TÉLUQ sur la part des mémoires et thèses rédigés avec l'aide de l'IA.",
+    "url": "https://www.ledevoir.com/actualites/education/1032878/grande-part-memoires-theses-universitaires-sont-desormais-rediges-aide-ia",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "Le Devoir"
+  },
+  {
+    "id": 682,
+    "title": "Tania Longpré sur la détection de l'IA dans les thèses",
+    "desc": "Tania Longpré rappelle que le détecteur Pangram se contourne.",
+    "url": "https://lnkd.in/p/eMzjPJsi",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "LinkedIn (Tania Longpré)"
+  },
+  {
+    "id": 683,
+    "title": "L'IA et notre créativité",
+    "desc": "Arnaud Vautherin cite une étude chinoise où une pédagogie avec IA favorise l'originalité, mais où les étudiants se sentent moins créatifs au quotidien.",
+    "url": "https://www.linkedin.com/posts/avautherin_lia-et-notre-cr%C3%A9ativit%C3%A9-ugcPost-7538016539074080768-184t/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "LinkedIn (Arnaud Vautherin)"
+  },
+  {
+    "id": 684,
+    "title": "Sylvie Chokron : FOBO et engagement cérébral",
+    "desc": "Sylvie Chokron évoque la FOBO et la baisse d'engagement cérébral quand on délègue à ChatGPT.",
+    "url": "https://www.facebook.com/share/v/18kxf7RdYN/",
+    "date": "2026-12-19",
+    "letter": 59,
+    "cat": "etudes",
+    "source": "Facebook (Sylvie Chokron)"
   }
 ]
