@@ -6391,13 +6391,13 @@
   },
   {
     "id": 640,
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "url": "https://claude.com/fr/changelog/cyber-safeguards-cryptanalysis",
     "date": "2026-12-12",
     "letter": 58,
     "cat": "securite",
-    "source": "TechCrunch",
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "desc": "Anthropic interdit d'utiliser Claude pour chercher des failles dans le chiffrement largement utilisé, y compris pour les chercheurs vérifiés."
+    "source": "Anthropic",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "desc": "Anthropic met à jour sa politique d'usage : Claude ne peut plus servir à concevoir des méthodes nouvelles ou améliorées pour casser la cryptographie largement utilisée."
   },
   {
     "id": 641,
